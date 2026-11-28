@@ -495,7 +495,7 @@ so the cumulative back-reaction up to level $k$ is $\sum_{\sigma\le k}\Nmodes(\s
 $3,8,16,29,50,84,140$ for $k=0,\dots,6$ \witness[backreaction\_cumulative]{P}. The gravitational side and the string side are here the
 same computation: \eqref{eq:israel} ties the extrinsic curvature to the shell tension, and
 \eqref{shell_tension_from_mode_count} ties that tension to the mode count, so what curves the geometry is the
-number of bits the level carries \witness[shell\_tension\_from\_mode\_count]{N}.
+number of bits the level carries, verified numerically, \witness[shell\_tension\_from\_mode\_count]{N}.
 \end{remark}
 
 \noindent The cosmological constant is determined, not chosen:
@@ -655,7 +655,7 @@ the arity $n=3$ fixed by the golden central chain $\golden^{2}+\golden^{-2}=3$.
 The electroweak data follow from the same modulus: the weak mixing angle at unification is
 $\sin^{2}\theta_W|_{\rm GUT}=\tfrac38=N(0)/N(2)$ \witness[weinberg\_angle\_gut]{P}
 running to $0.231$ at
-$M_Z$; the tower entropy ratio $S(3)/S(6)=\golden^{-3}$ \witness[entropy\_ratio\_S3\_S6]{P} marks the
+$M_Z$; the tower entropy ratio $S(3)/S(6)=\golden^{-3}$ is proved in Lean (\witness[entropy\_ratio\_S3\_S6]{P}) and marks the
 breaking $\Z_3\to\Z_4$ at the tower midpoint $\sigma=3$, and the $G$--$\Lambda$ duality reads $\golden^{-6}\golden^{+6}=1.$
 The generations are not placed radially by this $\sigma$-assignment:
 the charged-lepton ratios are not integer powers of $\pi$ ($m_\mu/m_e=\pi^{4.66}$), and a
@@ -1592,7 +1592,7 @@ with it the gap
   \sigma_{\mathrm{tension}}=q_m^{2}V>0,\qquad \Delta_{\mathrm{colour}}=\sqrt{\sigma_{\mathrm{tension}}}>0 .
 \end{equation}
 At the self-dual point $\tau=i$ the electric and magnetic gaps coincide, so the gap is invariant
-under the duality that relates strong and weak coupling. The dual-superconductor mechanism \witness[string\_tension\_positive]{N}
+under the duality that relates strong and weak coupling. The dual-superconductor mechanism, verified numerically (\witness[string\_tension\_positive]{N}),
 is \cite{KogutSusskind} ('t~Hooft--Mandelstam).
 \end{proposition}
 \begin{proposition}[The tension is welded to the tower]\label{prop:tension-weld}
