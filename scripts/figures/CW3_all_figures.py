@@ -4,6 +4,7 @@ Fig 1: alpha_s uniqueness | Fig 2: ER bridge identity
 Fig 3: N_modes staircase  | Fig 4: Top-down Gauss-Eisenstein
 Fig 5: AdS funnel+lattice+hypercube | Fig 6: Cylinder->Clifford torus
 """
+import repro  # noqa: E402  (pins SOURCE_DATE_EPOCH before matplotlib)
 import numpy as np, matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -25,6 +26,7 @@ def T_trig(s1,s2):
 RC={'font.family':'serif','font.serif':['DejaVu Serif'],'mathtext.fontset':'stix',
     'font.size':12,'axes.labelsize':13,'axes.linewidth':0.8,'lines.linewidth':1.2}
 plt.rcParams.update(RC)
+plt.rcParams.update(repro.FONT_EMBEDDING)   # CID TrueType, /ToUnicode
 
 def make_fig1():
     # Panel (a): spectral angle surface sin a(s1) cos a(s2).  Panel (b): integer
@@ -231,7 +233,8 @@ def make_fig4():
     alpha1_ = np.array([1,0]); alpha2_ = np.array([omega_.real, omega_.imag])
     a1_plus_a2 = alpha1_ + alpha2_
     plt.rcParams.update({'font.family':'serif','font.serif':['DejaVu Serif'],
-        'mathtext.fontset':'stix','font.size':16,'axes.linewidth':0.6})
+        'mathtext.fontset':'stix'})
+    plt.rcParams.update(repro.BIG_RC)   # this figure's base size, declared
     fig = plt.figure(figsize=(20, 12), facecolor='white')
     ax = fig.add_axes([0.0, 0.0, 1.0, 1.0])
     ax.set_facecolor('white'); ax.set_aspect('equal')
@@ -302,6 +305,7 @@ def make_fig4():
     print("  Fig4 saved")
 
 def make_fig5():
+    plt.rcParams.update(repro.BIG_RC)   # base size of the committed artifact
     fig=plt.figure(figsize=(10,18),facecolor='white')
     ax1=fig.add_subplot(311,projection='3d'); ax1.set_facecolor('white')
     for p in [ax1.xaxis.pane,ax1.yaxis.pane,ax1.zaxis.pane]: p.fill=False; p.set_edgecolor('#e8e8e8')
@@ -351,6 +355,7 @@ def make_fig5():
     print(f"  Fig5 saved")
 
 def make_fig6():
+    plt.rcParams.update(repro.BIG_RC)   # base size of the committed artifact
     fig=plt.figure(figsize=(10,16),facecolor='white')
     ax1=fig.add_subplot(211,projection='3d'); ax1.set_facecolor('white')
     for p in [ax1.xaxis.pane,ax1.yaxis.pane,ax1.zaxis.pane]: p.fill=False; p.set_edgecolor('#e0e0e0')

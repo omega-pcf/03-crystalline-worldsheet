@@ -26,13 +26,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-# Deterministic, text-extractable PDFs (see docs/figures.md): matplotlib
-# writes the wall clock into /CreationDate unless SOURCE_DATE_EPOCH is set,
-# and Type 3 fonts on matplotlib 3.10 carry no /ToUnicode, so pdftotext
-# loses the math glyphs.  Pinned to the timestamp of the figure round that
-# produced images/ (2026-11-09 19:31:03 -06:00); an explicitly exported
-# SOURCE_DATE_EPOCH still wins.  Set before matplotlib is imported.
-os.environ.setdefault("SOURCE_DATE_EPOCH", "1794274263")
+# Deterministic, text-extractable PDFs (see docs/figures.md and repro.py):
+# the SOURCE_DATE_EPOCH pin and the font embedding live in ``repro`` so the
+# modules' own entry points produce the same bytes as this one.
+import repro  # noqa: E402  (pins SOURCE_DATE_EPOCH before matplotlib)
 
 import matplotlib  # noqa: E402
 import CW3_all_figures  # noqa: E402
@@ -45,10 +42,7 @@ def apply_rc() -> None:
     ``CW3_all_figures`` sets its own ``RC`` at import time; this runs again
     before every generator so nothing can reset the font embedding.
     """
-    matplotlib.rcParams.update({
-        "pdf.fonttype": 42,          # CID TrueType carries /ToUnicode
-        "pdf.use14corefonts": False,
-    })
+    matplotlib.rcParams.update(repro.FONT_EMBEDDING)
 
 GENERATORS = [
     ("fig1_alphas_uniqueness", CW3_all_figures.make_fig1),

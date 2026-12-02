@@ -7,6 +7,7 @@ Fig 8: The GUE pair-correlation kernel K(u) = 1 - (sin πu / πu)²
 All zeros computed via mpmath.zetazero — no external tables, no fallback.
 Titles live in LaTeX captions, not in the figure PDFs.
 """
+import repro  # noqa: E402  (pins SOURCE_DATE_EPOCH before matplotlib)
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -23,6 +24,10 @@ RC = {
     'lines.linewidth': 1.2,
 }
 plt.rcParams.update(RC)
+plt.rcParams.update(repro.FONT_EMBEDDING)   # CID TrueType, /ToUnicode
+# The base size of the committed artifacts (16 pt) is declared inside each
+# figure, not here: a module-level update would also reach every figure of
+# the other module, since main.py imports both.
 
 # ── Colours ────────────────────────────────────────────────────────────
 C_GUE     = '#1a4a8a'
@@ -62,6 +67,7 @@ def _compute_spacings():
 # ════════════════════════════════════════════════════════════════════════
 
 def make_fig7():
+    plt.rcParams.update(repro.BIG_RC)   # base size of the committed artifact
     spacings, gammas = _compute_spacings()
     n = len(spacings)
     dmin = spacings.min()
@@ -125,6 +131,7 @@ def make_fig7():
 # ════════════════════════════════════════════════════════════════════════
 
 def make_fig8():
+    plt.rcParams.update(repro.BIG_RC)   # base size of the committed artifact
     fig, ax = plt.subplots(figsize=(10, 6.5), facecolor='white')
 
     u = np.linspace(-0.01, 5.0, 1000)
