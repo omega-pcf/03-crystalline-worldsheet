@@ -4,7 +4,7 @@ title: "The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽
   for the de Sitter observer problem"
 type: software
 version: 1.3.0
-date-released: 2026-11-29
+date-released: 2026-12-02
 authors:
   - family-names: González García
     given-names: Jorge Armando
@@ -529,7 +529,7 @@ references:
     year: 1973
     journal: Proceedings of Symposia in Pure Mathematics
     start: "181"
-    type: article
+    type: generic
     volume: "24"
   - authors:
       - family-names: Odlyzko
@@ -967,7 +967,7 @@ references:
     year: 2019
     journal: Proceedings of the ACM on Programming Languages
     start: 3:1
-    type: article
+    type: conference-paper
     volume: "3"
   - authors:
       - family-names: van Doorn
@@ -1217,7 +1217,7 @@ references:
       inequalities and pioneering quantum information science"
     date-published: 2022-01-01
     year: 2022
-    type: article
+    type: website
   - authors:
       - family-names: Branciard
         given-names: C.
@@ -1704,7 +1704,7 @@ references:
       - family-names: Wertz
         given-names: William F.
         name-suffix: Jr.
-    type: article
+    type: website
   - authors:
       - family-names: Lucas
         given-names: É.

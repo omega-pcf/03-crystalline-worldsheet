@@ -1,7 +1,7 @@
 [
   {
     "id": "Strominger01",
-    "type": "article",
+    "type": "article-journal",
     "title": "The dS/CFT correspondence",
     "author": [
       {
@@ -24,7 +24,7 @@
   },
   {
     "id": "Susskind95",
-    "type": "article",
+    "type": "article-journal",
     "title": "The world as a hologram",
     "author": [
       {
@@ -47,7 +47,7 @@
   },
   {
     "id": "Maldacena98",
-    "type": "article",
+    "type": "article-journal",
     "title": "The large N limit of superconformal field theories and supergravity",
     "author": [
       {
@@ -93,7 +93,7 @@
   },
   {
     "id": "KS00",
-    "type": "article",
+    "type": "article-journal",
     "title": "Supergravity and a confining gauge theory: duality cascades and χSB-resolution of naked singularities",
     "author": [
       {
@@ -139,7 +139,7 @@
   },
   {
     "id": "CLPW22",
-    "type": "article",
+    "type": "article-journal",
     "title": "An algebra of observables for de Sitter space",
     "author": [
       {
@@ -192,7 +192,7 @@
   },
   {
     "id": "BoussoPolchinski00",
-    "type": "article",
+    "type": "article-journal",
     "title": "Quantization of four-form fluxes and dynamical neutralization of the cosmological constant",
     "author": [
       {
@@ -220,7 +220,7 @@
   },
   {
     "id": "Douglas03",
-    "type": "article",
+    "type": "article-journal",
     "title": "The statistics of string/M theory vacua",
     "author": [
       {
@@ -244,7 +244,7 @@
   },
   {
     "id": "BoussoSusskind11",
-    "type": "article",
+    "type": "article-journal",
     "title": "The multiverse interpretation of quantum mechanics",
     "author": [
       {
@@ -318,7 +318,7 @@
   },
   {
     "id": "lawvere69",
-    "type": "article",
+    "type": "article-journal",
     "title": "Diagonal arguments and cartesian closed categories",
     "author": [
       {
@@ -341,7 +341,7 @@
   },
   {
     "id": "yanofsky03",
-    "type": "article",
+    "type": "article-journal",
     "title": "A universal approach to self-referential paradoxes, incompleteness and fixed points",
     "author": [
       {
@@ -385,7 +385,7 @@
   },
   {
     "id": "priest79",
-    "type": "article",
+    "type": "article-journal",
     "title": "The logic of paradox",
     "author": [
       {
@@ -408,7 +408,7 @@
   },
   {
     "id": "russell08",
-    "type": "article",
+    "type": "article-journal",
     "title": "Mathematical logic as based on the theory of types",
     "author": [
       {
@@ -454,7 +454,7 @@
   },
   {
     "id": "huerta2018m",
-    "type": "article",
+    "type": "article-journal",
     "title": "M-theory from the superpoint",
     "author": [
       {
@@ -481,7 +481,7 @@
   },
   {
     "id": "Witten95",
-    "type": "article",
+    "type": "article-journal",
     "title": "String theory dynamics in various dimensions",
     "author": [
       {
@@ -505,7 +505,7 @@
   },
   {
     "id": "connes98",
-    "type": "article",
+    "type": "article-journal",
     "title": "Noncommutative geometry and matrix theory",
     "author": [
       {
@@ -556,7 +556,7 @@
   },
   {
     "id": "Hurwitz1891",
-    "type": "article",
+    "type": "article-journal",
     "title": "Über die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche",
     "author": [
       {
@@ -600,7 +600,7 @@
   },
   {
     "id": "manin13",
-    "type": "article",
+    "type": "article-journal",
     "title": "Numbers as functions",
     "author": [
       {
@@ -643,7 +643,7 @@
   },
   {
     "id": "Veneziano",
-    "type": "article",
+    "type": "article-journal",
     "title": "Construction of a crossing-symmetric, Regge-behaved amplitude for linearly rising trajectories",
     "author": [
       {
@@ -666,7 +666,7 @@
   },
   {
     "id": "LaportaRemiddi96",
-    "type": "article",
+    "type": "article-journal",
     "title": "The analytical value of the electron (g-2) at order α³ in QED",
     "author": [
       {
@@ -693,7 +693,7 @@
   },
   {
     "id": "HartnollYang25",
-    "type": "article",
+    "type": "article-journal",
     "title": "The conformal primon gas at the end of time",
     "author": [
       {
@@ -720,7 +720,7 @@
   },
   {
     "id": "DeClerckHartnollYang25",
-    "type": "article",
+    "type": "article-journal",
     "title": "Wheeler–DeWitt wavefunctions for 5d BKL dynamics, automorphic L-functions and complex primon gases",
     "author": [
       {
@@ -773,7 +773,7 @@
   },
   {
     "id": "Montgomery73",
-    "type": "article",
+    "type": "chapter",
     "title": "The pair correlation of zeros of the zeta function",
     "author": [
       {
@@ -795,7 +795,7 @@
   },
   {
     "id": "Odlyzko87",
-    "type": "article",
+    "type": "article-journal",
     "title": "On the distribution of spacings between zeros of the zeta function",
     "author": [
       {
@@ -869,7 +869,7 @@
   },
   {
     "id": "Jagannathan2021",
-    "type": "article",
+    "type": "article-journal",
     "title": "The Fibonacci quasicrystal: case study of hidden dimensions and multifractality",
     "author": [
       {
@@ -891,7 +891,7 @@
   },
   {
     "id": "Jedrkiewicz2018",
-    "type": "article",
+    "type": "article-journal",
     "title": "Golden Ratio Gain Enhancement in Coherently Coupled Parametric Processes",
     "author": [
       {
@@ -910,7 +910,7 @@
   },
   {
     "id": "Sonnino2024",
-    "type": "article",
+    "type": "article-journal",
     "title": "The golden ratio family of extremal Kerr–Newman black holes and its implications for the cosmological constant",
     "author": [
       {
@@ -930,7 +930,7 @@
   },
   {
     "id": "Apery",
-    "type": "article",
+    "type": "article-journal",
     "title": "Irrationalité de ζ(2) et ζ(3)",
     "author": [
       {
@@ -1013,7 +1013,7 @@
   },
   {
     "id": "Kiely26",
-    "type": "article",
+    "type": "article-journal",
     "title": "Metrological approach to the emergence of classical objectivity",
     "author": [
       {
@@ -1055,7 +1055,7 @@
   },
   {
     "id": "Jacobson1995",
-    "type": "article",
+    "type": "article-journal",
     "title": "Thermodynamics of spacetime: the Einstein equation of state",
     "author": [
       {
@@ -1078,7 +1078,7 @@
   },
   {
     "id": "Jacobson2016",
-    "type": "article",
+    "type": "article-journal",
     "title": "Entanglement equilibrium and the Einstein equation",
     "author": [
       {
@@ -1101,7 +1101,7 @@
   },
   {
     "id": "Verlinde2011",
-    "type": "article",
+    "type": "article-journal",
     "title": "On the origin of gravity and the laws of Newton",
     "author": [
       {
@@ -1124,7 +1124,7 @@
   },
   {
     "id": "Verlinde2017",
-    "type": "article",
+    "type": "article-journal",
     "title": "Emergent gravity and the dark universe",
     "author": [
       {
@@ -1147,7 +1147,7 @@
   },
   {
     "id": "Landauer61",
-    "type": "article",
+    "type": "article-journal",
     "title": "Irreversibility and heat generation in the computing process",
     "author": [
       {
@@ -1170,7 +1170,7 @@
   },
   {
     "id": "Bekenstein73",
-    "type": "article",
+    "type": "article-journal",
     "title": "Black holes and entropy",
     "author": [
       {
@@ -1193,7 +1193,7 @@
   },
   {
     "id": "Hawking75",
-    "type": "article",
+    "type": "article-journal",
     "title": "Particle creation by black holes",
     "author": [
       {
@@ -1216,7 +1216,7 @@
   },
   {
     "id": "GibbonsHawking77",
-    "type": "article",
+    "type": "article-journal",
     "title": "Cosmological event horizons, thermodynamics, and particle creation",
     "author": [
       {
@@ -1243,7 +1243,7 @@
   },
   {
     "id": "BrownHenneaux86",
-    "type": "article",
+    "type": "article-journal",
     "title": "Central charges in the canonical realization of asymptotic symmetries: an example from three-dimensional gravity",
     "author": [
       {
@@ -1270,7 +1270,7 @@
   },
   {
     "id": "GKP98",
-    "type": "article",
+    "type": "article-journal",
     "title": "Gauge theory correlators from non-critical string theory",
     "author": [
       {
@@ -1301,7 +1301,7 @@
   },
   {
     "id": "Witten98",
-    "type": "article",
+    "type": "article-journal",
     "title": "Anti-de Sitter space and holography",
     "author": [
       {
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "RyuTakayanagi06",
-    "type": "article",
+    "type": "article-journal",
     "title": "Holographic derivation of entanglement entropy from the AdS/CFT correspondence",
     "author": [
       {
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "FiorenzaSatiSchreiber15",
-    "type": "article",
+    "type": "article-journal",
     "title": "Super Lie n-algebra extensions, higher WZW models and super p-branes with tensor multiplet fields",
     "author": [
       {
@@ -1453,7 +1453,7 @@
   },
   {
     "id": "lawvere96unity",
-    "type": "article",
+    "type": "article-journal",
     "title": "Unity and identity of opposites in calculus and physics",
     "author": [
       {
@@ -1516,7 +1516,7 @@
   },
   {
     "id": "AhrensKapulkinShulman15",
-    "type": "article",
+    "type": "article-journal",
     "title": "Univalent categories and the Rezk completion",
     "author": [
       {
@@ -1547,7 +1547,7 @@
   },
   {
     "id": "Gilbert19",
-    "type": "article",
+    "type": "paper-conference",
     "title": "Definitional proof-irrelevance without K",
     "author": [
       {
@@ -1603,7 +1603,7 @@
   },
   {
     "id": "deMouraUllrich21",
-    "type": "article",
+    "type": "article-journal",
     "title": "The Lean 4 theorem prover and programming language",
     "author": [
       {
@@ -1670,7 +1670,7 @@
   },
   {
     "id": "Oberarzbacher2013",
-    "type": "article",
+    "type": "article-journal",
     "title": "Los postulados básicos de la filosofía no-dualista del Shaivismo de Cachemira",
     "author": [
       {
@@ -1711,7 +1711,7 @@
   },
   {
     "id": "Santos2020",
-    "type": "article",
+    "type": "article-journal",
     "title": "Arquitetura vitruviana e retórica antiga",
     "author": [
       {
@@ -1733,7 +1733,7 @@
   },
   {
     "id": "MaldacenaSusskind13",
-    "type": "article",
+    "type": "article-journal",
     "title": "Cool horizons for entangled black holes",
     "author": [
       {
@@ -1760,7 +1760,7 @@
   },
   {
     "id": "AMPS13",
-    "type": "article",
+    "type": "article-journal",
     "title": "Black holes: complementarity or firewalls?",
     "author": [
       {
@@ -1795,7 +1795,7 @@
   },
   {
     "id": "Bell64",
-    "type": "article",
+    "type": "article-journal",
     "title": "On the Einstein Podolsky Rosen paradox",
     "author": [
       {
@@ -1817,7 +1817,7 @@
   },
   {
     "id": "Leggett03",
-    "type": "article",
+    "type": "article-journal",
     "title": "Nonlocal hidden-variable theories and quantum mechanics: an incompatibility theorem",
     "author": [
       {
@@ -1840,7 +1840,7 @@
   },
   {
     "id": "Groblacher07",
-    "type": "article",
+    "type": "article-journal",
     "title": "An experimental test of non-local realism",
     "author": [
       {
@@ -1887,7 +1887,7 @@
   },
   {
     "id": "FreedmanClauser72",
-    "type": "article",
+    "type": "article-journal",
     "title": "Experimental test of local hidden-variable theories",
     "author": [
       {
@@ -1914,7 +1914,7 @@
   },
   {
     "id": "Aspect82",
-    "type": "article",
+    "type": "article-journal",
     "title": "Experimental test of Bell's inequalities using time-varying analyzers",
     "author": [
       {
@@ -1945,7 +1945,7 @@
   },
   {
     "id": "Weihs98",
-    "type": "article",
+    "type": "article-journal",
     "title": "Violation of Bell's inequality under strict Einstein locality conditions",
     "author": [
       {
@@ -1984,7 +1984,7 @@
   },
   {
     "id": "Nobel2022",
-    "type": "article",
+    "type": "webpage",
     "title": "The Nobel Prize in Physics 2022: A. Aspect, J. F. Clauser, A. Zeilinger, for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
     "author": [
       {
@@ -2001,7 +2001,7 @@
   },
   {
     "id": "Branciard07",
-    "type": "article",
+    "type": "article-journal",
     "title": "Experimental falsification of Leggett's nonlocal variable model",
     "author": [
       {
@@ -2045,7 +2045,7 @@
   },
   {
     "id": "KT00",
-    "type": "article",
+    "type": "article-journal",
     "title": "Gravity duals of supersymmetric $SU(N)\\times SU(N+M)$ gauge theories",
     "author": [
       {
@@ -2094,7 +2094,7 @@
   },
   {
     "id": "fgc:farish22",
-    "type": "article",
+    "type": "article-journal",
     "title": "On isometrical perspective",
     "author": [
       {
@@ -2136,7 +2136,7 @@
   },
   {
     "id": "dirichlet",
-    "type": "article",
+    "type": "article-journal",
     "title": "Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied und Differenz ganzzahlig sind, unendlich viele Primzahlen enthält",
     "author": [
       {
@@ -2156,7 +2156,7 @@
   },
   {
     "id": "Riemann1859",
-    "type": "article",
+    "type": "article-journal",
     "title": "Ueber die Anzahl der Primzahlen unter einer gegebenen Größe",
     "author": [
       {
@@ -2217,7 +2217,7 @@
   },
   {
     "id": "ConnesConsaniSite",
-    "type": "article",
+    "type": "article-journal",
     "title": "The arithmetic site",
     "author": [
       {
@@ -2244,7 +2244,7 @@
   },
   {
     "id": "LopezPenaLorscheid",
-    "type": "article",
+    "type": "article-journal",
     "title": "Torified varieties and their geometries over 𝔽₁",
     "author": [
       {
@@ -2270,7 +2270,7 @@
   },
   {
     "id": "Israel66",
-    "type": "article",
+    "type": "article-journal",
     "title": "Singular hypersurfaces and thin shells in general relativity",
     "author": [
       {
@@ -2292,7 +2292,7 @@
   },
   {
     "id": "Frobenius1878",
-    "type": "article",
+    "type": "article-journal",
     "title": "Ueber lineare Substitutionen und bilineare Formen",
     "author": [
       {
@@ -2338,7 +2338,7 @@
   },
   {
     "id": "AlmheiriDongHarlow",
-    "type": "article",
+    "type": "article-journal",
     "title": "Bulk locality and quantum error correction in AdS/CFT",
     "author": [
       {
@@ -2369,7 +2369,7 @@
   },
   {
     "id": "ArkaniHamedTrnka",
-    "type": "article",
+    "type": "article-journal",
     "title": "The Amplituhedron",
     "author": [
       {
@@ -2396,7 +2396,7 @@
   },
   {
     "id": "ABHY18",
-    "type": "article",
+    "type": "article-journal",
     "title": "Scattering forms and the positive geometry of kinematics, color and the worldsheet",
     "author": [
       {
@@ -2431,7 +2431,7 @@
   },
   {
     "id": "AHL19",
-    "type": "article",
+    "type": "article-journal",
     "title": "Stringy canonical forms",
     "author": [
       {
@@ -2462,7 +2462,7 @@
   },
   {
     "id": "BCJ",
-    "type": "article",
+    "type": "article-journal",
     "title": "Perturbative Quantum Gravity as a Double Copy of Gauge Theory",
     "author": [
       {
@@ -2517,7 +2517,7 @@
   },
   {
     "id": "Bianconi",
-    "type": "article",
+    "type": "article-journal",
     "title": "Gravity from entropy",
     "author": [
       {
@@ -2564,7 +2564,7 @@
   },
   {
     "id": "FZ",
-    "type": "article",
+    "type": "article-journal",
     "title": "Cluster algebras II: Finite type classification",
     "author": [
       {
@@ -2614,7 +2614,7 @@
   },
   {
     "id": "KodamaWilliams",
-    "type": "article",
+    "type": "article-journal",
     "title": "KP solitons and total positivity for the Grassmannian",
     "author": [
       {
@@ -2640,7 +2640,7 @@
   },
   {
     "id": "KogutSusskind",
-    "type": "article",
+    "type": "article-journal",
     "title": "Hamiltonian formulation of Wilson's lattice gauge theories",
     "author": [
       {
@@ -2686,7 +2686,7 @@
   },
   {
     "id": "OsterwalderSchrader",
-    "type": "article",
+    "type": "article-journal",
     "title": "Axioms for Euclidean Green's functions",
     "author": [
       {
@@ -2731,7 +2731,7 @@
   },
   {
     "id": "Scott",
-    "type": "article",
+    "type": "article-journal",
     "title": "Grassmannians and cluster algebras",
     "author": [
       {
@@ -2754,7 +2754,7 @@
   },
   {
     "id": "Viazovska",
-    "type": "article",
+    "type": "article-journal",
     "title": "The sphere packing problem in dimension 8",
     "author": [
       {
@@ -2776,7 +2776,7 @@
   },
   {
     "id": "Wilson",
-    "type": "article",
+    "type": "article-journal",
     "title": "Confinement of quarks",
     "author": [
       {
@@ -2798,7 +2798,7 @@
   },
   {
     "id": "Schiller_ode_joy_wertz",
-    "type": "article",
+    "type": "webpage",
     "title": "Ode to Joy (An die Freude)",
     "author": [
       {
@@ -2827,7 +2827,7 @@
   },
   {
     "id": "Lucas1878",
-    "type": "article",
+    "type": "article-journal",
     "title": "Théorie des fonctions numériques simplement périodiques",
     "author": [
       {
@@ -2850,7 +2850,7 @@
   },
   {
     "id": "Minkowski1896",
-    "type": "article",
+    "type": "article-journal",
     "title": "Sur les propriétés des nombres entiers de la forme a x^2 + b y^2 + c z^2",
     "author": [
       {
@@ -2895,7 +2895,7 @@
   },
   {
     "id": "BisognanoWichmann75",
-    "type": "article",
+    "type": "article-journal",
     "title": "On the duality condition for a Hermitian scalar field",
     "author": [
       {
@@ -2922,7 +2922,7 @@
   },
   {
     "id": "Schmidt1907",
-    "type": "article",
+    "type": "article-journal",
     "title": "Zur Theorie der linearen und nichtlinearen Integralgleichungen",
     "author": [
       {
@@ -2944,7 +2944,7 @@
   },
   {
     "id": "Vaishnav25",
-    "type": "article",
+    "type": "article-journal",
     "title": "Lean4Less: eliminating definitional equalities from Lean via an extensional-to-intensional translation",
     "author": [
       {
