@@ -89,6 +89,8 @@
         ]
       ]
     },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.hep-th/9805114",
     "URL": "https://arxiv.org/abs/hep-th/9805114"
   },
   {
@@ -135,6 +137,8 @@
         ]
       ]
     },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.hep-th/0106109",
     "URL": "https://arxiv.org/abs/hep-th/0106109"
   },
   {
@@ -173,7 +177,7 @@
   },
   {
     "id": "Susskind03",
-    "type": "article",
+    "type": "chapter",
     "title": "The anthropic landscape of string theory",
     "author": [
       {
@@ -181,14 +185,24 @@
         "given": "L."
       }
     ],
+    "editor": [
+      {
+        "given": "Bernard",
+        "family": "Carr"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
-          2003
+          2007
         ]
       ]
     },
-    "URL": "https://arxiv.org/abs/hep-th/0302219"
+    "container-title": "Universe or Multiverse?",
+    "page": "247-266",
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/CBO9781107050990.018",
+    "note": "arXiv:hep-th/0302219"
   },
   {
     "id": "BoussoPolchinski00",
@@ -295,11 +309,13 @@
         ]
       ]
     },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.1903.11115",
     "URL": "https://arxiv.org/abs/1903.11115"
   },
   {
     "id": "Cooper2026",
-    "type": "article",
+    "type": "article-journal",
     "title": "Holographic equidistribution",
     "author": [
       {
@@ -314,7 +330,13 @@
         ]
       ]
     },
-    "URL": "https://arxiv.org/abs/2602.12265"
+    "container-title": "Journal of High Energy Physics",
+    "container-title-short": "JHEP",
+    "volume": "2026",
+    "issue": "08",
+    "page": "212",
+    "DOI": "10.1007/JHEP08(2026)212",
+    "note": "arXiv:2602.12265"
   },
   {
     "id": "lawvere69",
@@ -1377,6 +1399,8 @@
         ]
       ]
     },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.1806.08362",
     "URL": "https://arxiv.org/abs/1806.08362"
   },
   {
@@ -1666,6 +1690,8 @@
         ]
       ]
     },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.1310.7930",
     "URL": "https://arxiv.org/abs/1310.7930"
   },
   {
@@ -2131,7 +2157,8 @@
         ]
       ]
     },
-    "DOI": "10.1016/j.jalgebra.2009.05.008",
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.0906.3146",
     "URL": "https://arxiv.org/abs/0906.3146"
   },
   {
@@ -2727,6 +2754,8 @@
         ]
       ]
     },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.math/0609764",
     "URL": "https://arxiv.org/abs/math/0609764"
   },
   {
