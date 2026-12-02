@@ -108,13 +108,17 @@ references:
         given-names: L.
       - family-names: Witten
         given-names: E.
+    doi: 10.48550/arXiv.hep-th/9805114
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.hep-th/9805114
       - type: url
         value: https://arxiv.org/abs/hep-th/9805114
     title: The holographic bound in anti-de Sitter space
     url: https://arxiv.org/abs/hep-th/9805114
     date-published: 1998-01-01
     year: 1998
+    journal: arXiv
     type: article
   - authors:
       - family-names: Klebanov
@@ -136,13 +140,17 @@ references:
   - authors:
       - family-names: Witten
         given-names: E.
+    doi: 10.48550/arXiv.hep-th/0106109
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.hep-th/0106109
       - type: url
         value: https://arxiv.org/abs/hep-th/0106109
     title: Quantum gravity in de Sitter space
     url: https://arxiv.org/abs/hep-th/0106109
     date-published: 2001-01-01
     year: 2001
+    journal: arXiv
     type: article
   - authors:
       - family-names: Chandrasekaran
@@ -163,14 +171,23 @@ references:
   - authors:
       - family-names: Susskind
         given-names: L.
+    doi: 10.1017/CBO9781107050990.018
     identifiers:
-      - type: url
-        value: https://arxiv.org/abs/hep-th/0302219
+      - type: doi
+        value: 10.1017/CBO9781107050990.018
     title: The anthropic landscape of string theory
-    url: https://arxiv.org/abs/hep-th/0302219
-    date-published: 2003-01-01
-    year: 2003
-    type: article
+    date-published: 2007-01-01
+    year: 2007
+    editors:
+      - family-names: Carr
+        given-names: Bernard
+    journal: Universe or Multiverse?
+    notes: arXiv:hep-th/0302219
+    publisher:
+      name: Cambridge University Press
+    start: "247"
+    end: "266"
+    type: generic
   - authors:
       - family-names: Bousso
         given-names: R.
@@ -234,25 +251,34 @@ references:
         given-names: S. H.
       - family-names: Stanford
         given-names: D.
+    doi: 10.48550/arXiv.1903.11115
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.1903.11115
       - type: url
         value: https://arxiv.org/abs/1903.11115
     title: JT gravity as a matrix integral
     url: https://arxiv.org/abs/1903.11115
     date-published: 2019-01-01
     year: 2019
+    journal: arXiv
     type: article
   - authors:
       - family-names: Cooper
         given-names: N.
+    doi: 10.1007/JHEP08(2026)212
     identifiers:
-      - type: url
-        value: https://arxiv.org/abs/2602.12265
+      - type: doi
+        value: 10.1007/JHEP08(2026)212
     title: Holographic equidistribution
-    url: https://arxiv.org/abs/2602.12265
     date-published: 2026-01-01
     year: 2026
+    issue: "08"
+    journal: Journal of High Energy Physics
+    notes: arXiv:2602.12265
+    start: "212"
     type: article
+    volume: "2026"
   - authors:
       - family-names: Lawvere
         given-names: F. W.
@@ -862,13 +888,17 @@ references:
         given-names: L.
       - family-names: Vafa
         given-names: C.
+    doi: 10.48550/arXiv.1806.08362
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.1806.08362
       - type: url
         value: https://arxiv.org/abs/1806.08362
     title: De Sitter space and the swampland
     url: https://arxiv.org/abs/1806.08362
     date-published: 2018-01-01
     year: 2018
+    journal: arXiv
     type: article
   - authors:
       - family-names: Polchinski
@@ -1027,13 +1057,17 @@ references:
   - authors:
       - family-names: Schreiber
         given-names: U.
+    doi: 10.48550/arXiv.1310.7930
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.1310.7930
       - type: url
         value: https://arxiv.org/abs/1310.7930
     title: Differential cohomology in a cohesive ∞-topos
     url: https://arxiv.org/abs/1310.7930
     date-published: 2013-01-01
     year: 2013
+    journal: arXiv
     type: article
   - authors:
       - family-names: Oberarzbacher
@@ -1305,16 +1339,17 @@ references:
   - authors:
       - family-names: Borger
         given-names: J.
-    doi: 10.1016/j.jalgebra.2009.05.008
+    doi: 10.48550/arXiv.0906.3146
     identifiers:
       - type: doi
-        value: 10.1016/j.jalgebra.2009.05.008
+        value: 10.48550/arXiv.0906.3146
       - type: url
         value: https://arxiv.org/abs/0906.3146
     title: Lambda-rings and the field with one element
     url: https://arxiv.org/abs/0906.3146
     date-published: 2009-01-01
     year: 2009
+    journal: arXiv
     type: article
   - authors:
       - family-names: Dirichlet
@@ -1645,13 +1680,17 @@ references:
   - authors:
       - family-names: Postnikov
         given-names: A.
+    doi: 10.48550/arXiv.math/0609764
     identifiers:
+      - type: doi
+        value: 10.48550/arXiv.math/0609764
       - type: url
         value: https://arxiv.org/abs/math/0609764
     title: Total positivity, Grassmannians, and networks
     url: https://arxiv.org/abs/math/0609764
     date-published: 2006-01-01
     year: 2006
+    journal: arXiv
     type: article
   - authors:
       - family-names: Scott
