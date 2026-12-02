@@ -266,7 +266,7 @@
     "container-title": "Physical Review D",
     "container-title-short": "Phys. Rev. D",
     "volume": "85",
-    "article-number": "045007",
+    "page": "045007",
     "URL": "https://arxiv.org/abs/1105.3796",
     "DOI": "10.1103/PhysRevD.85.045007"
   },
@@ -832,7 +832,7 @@
         ]
       ]
     },
-    "series": "Mathematical Surveys and Monographs",
+    "collection-title": "Mathematical Surveys and Monographs",
     "volume": "118",
     "publisher": "American Mathematical Society",
     "publisher-place": "Providence, RI, USA"
@@ -887,7 +887,7 @@
     "container-title": "Reviews of Modern Physics",
     "container-title-short": "Rev. Mod. Phys.",
     "volume": "93",
-    "article-number": "045001"
+    "page": "045001"
   },
   {
     "id": "Jedrkiewicz2018",
@@ -926,7 +926,7 @@
     },
     "container-title": "Axioms",
     "volume": "13",
-    "article-number": "862"
+    "page": "862"
   },
   {
     "id": "Apery",
@@ -1051,7 +1051,7 @@
     "container-title": "Physical Review A",
     "container-title-short": "Phys. Rev. A",
     "volume": "113",
-    "article-number": "022403"
+    "page": "022403"
   },
   {
     "id": "Jacobson1995",
@@ -1096,7 +1096,7 @@
     "container-title": "Physical Review Letters",
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "116",
-    "article-number": "201101",
+    "page": "201101",
     "URL": "https://arxiv.org/abs/1505.04753"
   },
   {
@@ -1142,7 +1142,7 @@
     "container-title": "SciPost Physics",
     "container-title-short": "SciPost Phys.",
     "volume": "2",
-    "article-number": "016",
+    "page": "016",
     "URL": "https://arxiv.org/abs/1611.02269"
   },
   {
@@ -1346,7 +1346,7 @@
     "container-title": "Physical Review Letters",
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "96",
-    "article-number": "181602"
+    "page": "181602"
   },
   {
     "id": "Obied18",
@@ -1448,7 +1448,7 @@
     "container-title": "International Journal of Geometric Methods in Modern Physics",
     "container-title-short": "Int. J. Geom. Methods Mod. Phys.",
     "volume": "12",
-    "article-number": "1550018",
+    "page": "1550018",
     "URL": "https://arxiv.org/abs/1308.5264"
   },
   {
@@ -1728,7 +1728,7 @@
     },
     "container-title": "Archai",
     "volume": "28",
-    "article-number": "e02804",
+    "page": "e02804",
     "DOI": "10.14195/1984-249X_28_4"
   },
   {
@@ -2039,7 +2039,7 @@
     "container-title": "Physical Review Letters",
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "99",
-    "article-number": "210407",
+    "page": "210407",
     "URL": "https://arxiv.org/abs/0708.0584",
     "DOI": "10.1103/PhysRevLett.99.210407"
   },
@@ -2890,7 +2890,7 @@
     },
     "publisher": "Routledge",
     "publisher-place": "New York",
-    "series": "Contemporary Concepts in Physics",
+    "collection-title": "Contemporary Concepts in Physics",
     "volume": "3"
   },
   {

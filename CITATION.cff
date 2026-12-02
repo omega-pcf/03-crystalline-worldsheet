@@ -224,6 +224,7 @@ references:
     date-published: 2012-01-01
     year: 2012
     journal: Physical Review D
+    start: "045007"
     type: article
     volume: "85"
   - authors:
@@ -545,6 +546,7 @@ references:
       - family-names: Buium
         given-names: A.
     title: Arithmetic Differential Equations
+    collection-title: Mathematical Surveys and Monographs
     date-published: 2005-01-01
     year: 2005
     publisher:
@@ -578,6 +580,7 @@ references:
     date-published: 2021-01-01
     year: 2021
     journal: Reviews of Modern Physics
+    start: "045001"
     type: article
     volume: "93"
   - authors:
@@ -594,6 +597,7 @@ references:
     date-published: 2024-01-01
     year: 2024
     journal: Axioms
+    start: "862"
     type: article
     volume: "13"
   - authors:
@@ -670,6 +674,7 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Physical Review A
+    start: "022403"
     type: article
     volume: "113"
   - authors:
@@ -697,6 +702,7 @@ references:
     date-published: 2016-01-01
     year: 2016
     journal: Physical Review Letters
+    start: "201101"
     type: article
     volume: "116"
   - authors:
@@ -724,6 +730,7 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: SciPost Physics
+    start: "016"
     type: article
     volume: "2"
   - authors:
@@ -843,6 +850,7 @@ references:
     date-published: 2006-01-01
     year: 2006
     journal: Physical Review Letters
+    start: "181602"
     type: article
     volume: "96"
   - authors:
@@ -900,6 +908,7 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: International Journal of Geometric Methods in Modern Physics
+    start: "1550018"
     type: article
     volume: "12"
   - authors:
@@ -1058,6 +1067,7 @@ references:
     date-published: 2020-01-01
     year: 2020
     journal: Archai
+    start: e02804
     type: article
     volume: "28"
   - authors:
@@ -1242,6 +1252,7 @@ references:
     date-published: 2007-01-01
     year: 2007
     journal: Physical Review Letters
+    start: "210407"
     type: article
     volume: "99"
   - authors:
@@ -1737,6 +1748,7 @@ references:
       - family-names: Polyakov
         given-names: A. M.
     title: Gauge Fields and Strings
+    collection-title: Contemporary Concepts in Physics
     date-published: 1987-01-01
     year: 1987
     publisher:
