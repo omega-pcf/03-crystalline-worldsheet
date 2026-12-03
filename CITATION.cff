@@ -650,22 +650,23 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Companion paper (2026).
+    notes: Preprint
     type: article
   - authors:
       - name: J. A. González García et al.
-    doi: 10.5281/zenodo.21731878
+    doi: 10.5281/zenodo.21681394
     identifiers:
       - type: doi
-        value: 10.5281/zenodo.21731878
+        value: 10.5281/zenodo.21681394
       - type: url
-        value: https://doi.org/10.5281/zenodo.21731878
+        value: https://doi.org/10.5281/zenodo.21681394
     title: Simultaneous identities of the golden ratio and Euler's identity,
       formally verified in Lean 4 over the known Mersenne prime exponents
-    url: https://doi.org/10.5281/zenodo.21731878
+    url: https://doi.org/10.5281/zenodo.21681394
     date-published: 2026-01-01
     year: 2026
-    notes: Companion paper (2026).
+    journal: Zenodo
+    notes: Preprint
     type: article
   - authors:
       - name: J. A. González García et al.
@@ -681,7 +682,7 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Companion paper (2026).
+    notes: Preprint
     type: article
   - authors:
       - family-names: Kiely
