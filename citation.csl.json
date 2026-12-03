@@ -990,7 +990,7 @@
     "container-title": "Zenodo",
     "DOI": "10.5281/zenodo.19492791",
     "URL": "https://doi.org/10.5281/zenodo.19492791",
-    "note": "Companion paper (2026)."
+    "note": "Preprint"
   },
   {
     "id": "Corr",
@@ -1008,9 +1008,10 @@
         ]
       ]
     },
-    "note": "Companion paper (2026).",
-    "DOI": "10.5281/zenodo.21731878",
-    "URL": "https://doi.org/10.5281/zenodo.21731878"
+    "note": "Preprint",
+    "container-title": "Zenodo",
+    "DOI": "10.5281/zenodo.21681394",
+    "URL": "https://doi.org/10.5281/zenodo.21681394"
   },
   {
     "id": "HP",
@@ -1031,7 +1032,7 @@
     "container-title": "Zenodo",
     "DOI": "10.5281/zenodo.17619486",
     "URL": "https://doi.org/10.5281/zenodo.17619486",
-    "note": "Companion paper (2026)."
+    "note": "Preprint"
   },
   {
     "id": "Kiely26",
