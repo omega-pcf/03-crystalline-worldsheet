@@ -2,7 +2,7 @@
   "title": "The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽₁ for the de Sitter observer problem",
   "description": "Holography and the Riemann hypothesis are missing the same kind of object. The pair correlation of the zeros of ζ follows GUE statistics; so does the boundary side of low-dimensional holography, where the bulk of JT gravity is recovered only as an average over an ensemble of theories. An ensemble is what one writes for want of an individual—the Hermitian operator of Hilbert–Pólya in one case, a single microstate in the other—and an average is a fact about the description, not about what exists. Based on this reading, and on other known connections between the primes and black holes, and between the odd zeta values and string and particle amplitudes, we propose that the obstruction in de Sitter is <b>epistemological</b>—a circumstance of mathematical circularity—rather than <b>ontological</b>—a matter of vacuum selection. At this intersection the obstruction takes one form: how to describe the object without referring to the object, which the 𝔽₁ program seeks to circumvent in arithmetic and the Hilbert–Pólya problem poses for the operator. We trace it to the non-paradoxical self-reference of binary language, in the precise sense of the Lawvere fixed-point theorem and the Yanofsky diagonal g(t)=α(f(t,t)), as one of the most studied cases of self-referential circularity; and we analyse the strategies for confronting this circularity and their relation to the 𝔽₁ program for proving the Riemann hypothesis—particularly Yuri Manin's proposed use of the same noncommutative tori that M-theory uses, but to approach that program. From our own use of this torus we construct a string cocone, from which we later derive previously proposed criteria for holography in de Sitter, as well as the operator we propose as the microstate.",
   "version": "1.3.0",
-  "publication_date": "2026-12-02",
+  "publication_date": "2026-12-03",
   "creators": [
     {
       "name": "González García, Jorge Armando",
@@ -85,6 +85,9 @@
     "G. Sonnino et al. (2024). The golden ratio family of extremal Kerr–Newman black holes and its implications for the cosmological constant. Axioms. 13, 862.",
     "Gibbons, G. W.; Hawking, S. W. (1977). Cosmological event horizons, thermodynamics, and particle creation. Physical Review D. 15, 2738. https://doi.org/10.1103/PhysRevD.15.2738",
     "Gilbert, G.; Cockx, J.; Sozeau, M.; Tabareau, N. (2019). Definitional proof-irrelevance without K. Proceedings of the ACM on Programming Languages. 3, 3:1. https://doi.org/10.1145/3290316",
+    "González García, Jorge Armando; González García, Víctor Manuel; Dressler Pérez, Itzel Marion; García Ordóñez, Luz María (2026). Odd Zeta Values from the PCF Torus: φ and π as Arithmetic-Geometric Sources. Zenodo. https://doi.org/10.5281/zenodo.19492791",
+    "González García, Jorge Armando; González García, Víctor Manuel; Dressler Pérez, Itzel Marion; García Ordóñez, Luz María (2026). Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents. Zenodo. https://doi.org/10.5281/zenodo.21681394",
+    "González García, Jorge Armando; González García, Víctor Manuel; Dressler Pérez, Itzel Marion; García Ordóñez, Luz María; Moreno, M. (2026). The Hilbert–Pólya Operator and the Primitive Structure of the Complex Plane: Between 𝔽₁, String Theory, and Ancient Geometry. Zenodo. https://doi.org/10.5281/zenodo.17619486",
     "Grisales Herrera, Javier (2024). Simetría Áurea Prima. https://repository.ut.edu.co/entities/publication/8f90e22e-d00a-4341-ac57-651b89ae0f01",
     "Gröblacher, S.; Paterek, T.; Kaltenbaek, R.; Brukner, Č.; Żukowski, M.; Aspelmeyer, M.; Zeilinger, A. (2007). An experimental test of non-local realism. Nature. 446, 871. https://doi.org/10.1038/nature05677 https://arxiv.org/abs/0704.2529",
     "Gubser, S. S.; Klebanov, I. R.; Polyakov, A. M. (1998). Gauge theory correlators from non-critical string theory. Physics Letters B. 428, 105. https://doi.org/10.1016/S0370-2693(98)00377-3",
@@ -94,9 +97,6 @@
     "Huerta, J.; Schreiber, U. (2018). M-theory from the superpoint. Letters in Mathematical Physics. 108, 2695. https://doi.org/10.1007/s11005-018-1110-z",
     "Hurwitz, A. (1891). Über die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche. Mathematische Annalen. 39, 279.",
     "Israel, W. (1966). Singular hypersurfaces and thin shells in general relativity. Il Nuovo Cimento. 44, 1. https://doi.org/10.1007/BF02710419",
-    "J. A. González García et al. (2026). Odd Zeta Values from the PCF Torus: φ and π as Arithmetic-Geometric Sources. Zenodo. https://doi.org/10.5281/zenodo.19492791",
-    "J. A. González García et al. (2026). Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents. Zenodo. https://doi.org/10.5281/zenodo.21681394",
-    "J. A. González García et al. (2026). The Hilbert–Pólya Operator and the Primitive Structure of the Complex Plane: Between 𝔽₁, String Theory, and Ancient Geometry. Zenodo. https://doi.org/10.5281/zenodo.17619486",
     "Jacobi, C. G. J. (1829). Fundamenta nova theoriae functionum ellipticarum. Bornträger.",
     "Jacobson, T. (1995). Thermodynamics of spacetime: the Einstein equation of state. Physical Review Letters. 75, 1260. https://arxiv.org/abs/gr-qc/9504004",
     "Jacobson, T. (2016). Entanglement equilibrium and the Einstein equation. Physical Review Letters. 116, 201101. https://arxiv.org/abs/1505.04753",

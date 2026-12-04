@@ -4,7 +4,7 @@ title: "The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽
   for the de Sitter observer problem"
 type: software
 version: 1.3.0
-date-released: 2026-12-02
+date-released: 2026-12-03
 authors:
   - family-names: González García
     given-names: Jorge Armando
@@ -637,7 +637,14 @@ references:
     type: article
     volume: "61"
   - authors:
-      - name: J. A. González García et al.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
     doi: 10.5281/zenodo.19492791
     identifiers:
       - type: doi
@@ -653,7 +660,14 @@ references:
     notes: Preprint
     type: article
   - authors:
-      - name: J. A. González García et al.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
     doi: 10.5281/zenodo.21681394
     identifiers:
       - type: doi
@@ -669,7 +683,16 @@ references:
     notes: Preprint
     type: article
   - authors:
-      - name: J. A. González García et al.
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
+      - family-names: Moreno
+        given-names: M.
     doi: 10.5281/zenodo.17619486
     identifiers:
       - type: doi
