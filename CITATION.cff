@@ -674,8 +674,8 @@ references:
         value: 10.5281/zenodo.21681394
       - type: url
         value: https://doi.org/10.5281/zenodo.21681394
-    title: Simultaneous identities of the golden ratio and Euler's identity,
-      formally verified in Lean 4 over the known Mersenne prime exponents
+    title: Simultaneous identities of the golden ratio and Euler's identity over the
+      known Mersenne prime exponents
     url: https://doi.org/10.5281/zenodo.21681394
     date-published: 2026-01-01
     year: 2026
