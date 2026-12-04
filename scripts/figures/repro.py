@@ -6,8 +6,10 @@ Single source of the two pins that decide what the PDF bytes are:
    ``/CreationDate`` unless the environment variable is set, so two runs of
    a generator used to produce different bytes and leave ``git status
    images/`` dirty.  Pinned to the timestamp of the figure round that
-   produced ``images/`` (2026-11-09 19:31:03 -06:00); an explicitly
-   exported ``SOURCE_DATE_EPOCH`` still wins.
+   produced ``images/`` (2026-11-09 19:31:03 -06:00), and forced rather
+   than defaulted: a build or a release exports its own
+   ``SOURCE_DATE_EPOCH``, which would otherwise be stamped into every
+   figure and drift the committed bytes on each release.
 2. ``pdf.fonttype = 42``.  Type 3 fonts on matplotlib 3.10 carry no
    ``/ToUnicode`` CMap, so ``pdftotext`` loses the math glyphs; CID
    TrueType embeds the CMap.
@@ -23,7 +25,7 @@ from __future__ import annotations
 
 import os
 
-os.environ.setdefault("SOURCE_DATE_EPOCH", "1794274263")
+os.environ["SOURCE_DATE_EPOCH"] = "1794274263"
 
 # rcParams that decide the embedding.  Re-applied before every generator
 # (the modules set their own ``RC`` dict, which does not carry these).
