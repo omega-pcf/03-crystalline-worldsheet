@@ -31,7 +31,7 @@ From our own use of this torus we construct a string cocone, from which we later
 González García, J. A., González García, V. M., García Ordóñez, L. M., & Dressler Pérez, I. M. (2026). *The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽₁ for the de Sitter observer problem*. Preprint. DOI: [10.5281/zenodo.21343602](https://doi.org/10.5281/zenodo.21343602).
 
 ```bibtex
-@article{CW6,
+@article{gonzalez26cw,
   author  = {González García, J. A. and González García, V. M. and García Ordóñez, L. M. and Dressler Pérez, I. M.},
   title   = {The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽₁ for the de Sitter observer problem},
   journal = {Preprint},
