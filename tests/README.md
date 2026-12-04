@@ -1,7 +1,7 @@
 # Test suite — 03-crystalline-worldsheet
 
 The numerical companion of the manuscript (`02-methods`, "The numerical
-companion is the pytest suite in `tests/`). <!-- counts:begin id="suite-total" -->587<!-- counts:end id="suite-total" --> tests, ~25 s.
+companion is the pytest suite in `tests/`). <!-- counts:begin id="suite-total" -->578<!-- counts:end id="suite-total" --> tests, ~25 s.
 
 ## How to run it
 
