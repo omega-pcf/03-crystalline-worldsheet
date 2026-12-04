@@ -68,3 +68,12 @@ working at 40 mpmath digits does not rebuild the constants at its own precision.
   `test_lucas[3]`, `test_logarithmic_derivative[0.0]`): the manuscript and the
   witness decisions quote them by name.
 * Deterministic RNGs only (seeds in `conftest.py`); no network, no writes.
+
+## Shared TypeScript harness
+
+`pnpm run test:build` runs the TypeScript property tests that are not manuscript
+claims. `scripts/tests/preprint-notes.test.ts` — a family-shared file, pinned in
+`scripts/shared-files.json` — runs the release hook against synthetic fixtures:
+the concept DOI decides whatever the key is called, the key list is the fallback
+only when `package.json` has no `metadata.doi`, and a second pass is
+byte-identical (`--check` then reports `up to date`).
