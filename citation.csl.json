@@ -972,12 +972,25 @@
     "page": "11"
   },
   {
-    "id": "F1",
+    "id": "gonzalez26oddzeta",
     "type": "article",
     "title": "Odd Zeta Values from the PCF Torus: φ and π as Arithmetic-Geometric Sources",
     "author": [
       {
-        "literal": "J. A. González García et al."
+        "family": "González García",
+        "given": "Jorge Armando"
+      },
+      {
+        "family": "González García",
+        "given": "Víctor Manuel"
+      },
+      {
+        "family": "Dressler Pérez",
+        "given": "Itzel Marion"
+      },
+      {
+        "family": "García Ordóñez",
+        "given": "Luz María"
       }
     ],
     "issued": {
