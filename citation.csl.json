@@ -993,12 +993,25 @@
     "note": "Preprint"
   },
   {
-    "id": "Corr",
+    "id": "gonzalez26mersenne",
     "type": "article",
     "title": "Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents",
     "author": [
       {
-        "literal": "J. A. González García et al."
+        "family": "González García",
+        "given": "Jorge Armando"
+      },
+      {
+        "family": "González García",
+        "given": "Víctor Manuel"
+      },
+      {
+        "family": "Dressler Pérez",
+        "given": "Itzel Marion"
+      },
+      {
+        "family": "García Ordóñez",
+        "given": "Luz María"
       }
     ],
     "issued": {
