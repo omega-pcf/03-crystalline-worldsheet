@@ -1008,7 +1008,7 @@
   {
     "id": "gonzalez26mersenne",
     "type": "article",
-    "title": "Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents",
+    "title": "Simultaneous identities of the golden ratio and Euler's identity over the known Mersenne prime exponents",
     "author": [
       {
         "family": "González García",
