@@ -1027,12 +1027,29 @@
     "URL": "https://doi.org/10.5281/zenodo.21681394"
   },
   {
-    "id": "HP",
+    "id": "gonzalez25hp",
     "type": "article",
     "title": "The Hilbert–Pólya Operator and the Primitive Structure of the Complex Plane: Between 𝔽₁, String Theory, and Ancient Geometry",
     "author": [
       {
-        "literal": "J. A. González García et al."
+        "family": "González García",
+        "given": "Jorge Armando"
+      },
+      {
+        "family": "González García",
+        "given": "Víctor Manuel"
+      },
+      {
+        "family": "Dressler Pérez",
+        "given": "Itzel Marion"
+      },
+      {
+        "family": "García Ordóñez",
+        "given": "Luz María"
+      },
+      {
+        "family": "Moreno",
+        "given": "M."
       }
     ],
     "issued": {
