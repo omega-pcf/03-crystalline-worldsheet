@@ -1882,7 +1882,7 @@ end V11fig
 -- Backs the demonstrated remark that past/future is fixed by the entropy
 -- arrow + the spectral rotation.
 -- ════════════════════════════════════════════════════════════════════════
-namespace PCF_Dynamics
+namespace PCFDynamics
 
 noncomputable def φ : ℝ := (1 + Real.sqrt 5) / 2
 
@@ -1911,7 +1911,7 @@ theorem rotation_rate_grows {ε₀ σ₁ σ₂ : ℝ} (hε : 0 < ε₀) (h : σ�
   have hgrow : φ ^ σ₁ < φ ^ σ₂ := Real.rpow_lt_rpow_of_exponent_lt phi_gt_one h
   exact mul_lt_mul_of_pos_left hgrow hε
 
-end PCF_Dynamics
+end PCFDynamics
 
 
 -- ═══════════ PART II ═══════════
@@ -2127,7 +2127,7 @@ end SitterPCF
 /- ============================================================================
    PART III — W10 antipodal: two theorems added so no cited tag is unbacked.
    ============================================================================ -/
-section PCF_W10_Antipodal
+section PCFW10Antipodal
 open Real
 open PaperS2
 
@@ -2144,7 +2144,7 @@ theorem dS_covers_half_hyperboloid {ℓ t : ℝ} (hℓ : 0 < ℓ) :
 theorem observer_half_from_norms : normP * normC * normF = 1 / 2 :=
   norm_product_half
 
-end PCF_W10_Antipodal
+end PCFW10Antipodal
 
 /-! ### Bridge and gauge theory (D3 / eq:bridge-BH tags). -/
 
