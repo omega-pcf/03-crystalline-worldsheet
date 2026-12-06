@@ -103,3 +103,4 @@ evidence and the method.>
 |---|---|---|---|---|
 | `DEC-001` | Witness decision gates — 03-crystalline-worldsheet | superseded by `docs/witness-decisions.md` (historical line numbers) | 2026-11-16 | [`20261116_DEC-001_witness_decision_gates.md`](20261116_DEC-001_witness_decision_gates.md) |
 | `WIT-001` | Witness compliance: every witness site with its criterion quantities | applied | 2026-11-16 | [`20261116_WIT-001_criterion_sites.md`](20261116_WIT-001_criterion_sites.md) |
+| `WIT-002` | Witness own-line audit: criterion quantities, source form, rendered form | open — 4 mechanical rows and 7 judgement rows, nothing applied | 2026-12-05 | [`20261205_WIT-002_own_line_review.md`](20261205_WIT-002_own_line_review.md) |
