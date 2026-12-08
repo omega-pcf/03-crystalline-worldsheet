@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.1](https://github.com/omega-pcf/03-crystalline-worldsheet/compare/v1.4.0...v1.4.1) (2026-12-08)
+
+### Bug Fixes
+
+* **release:** guard the pyproject bump and relock uv.lock ([bf12ea5](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/bf12ea50c4e5d767d489712b2f85ed0302c12994))
+
 ## [1.4.0](https://github.com/omega-pcf/03-crystalline-worldsheet/compare/v1.3.0...v1.4.0) (2026-12-08)
 
 ### Features
