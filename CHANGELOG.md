@@ -1,5 +1,51 @@
 # Changelog
 
+## [1.4.0](https://github.com/omega-pcf/03-crystalline-worldsheet/compare/v1.3.0...v1.4.0) (2026-12-08)
+
+### Features
+
+* **build:** add pnpm run build:cleanup for on-demand artifact purging ([3d3c9e2](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/3d3c9e28c663a5699482a050dc9904fe764ecb32))
+* **build:** date the document by the last change to its sources ([66cabab](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/66cabab49110fbf36f15ce1f502d0d9511b611bd))
+* **build:** derive the dev identifier from the source content ([17de57d](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/17de57d914e7a0c6358c081e536a503e65534846))
+* **build:** derive the epoch from the source content ([86bdddb](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/86bdddb7fc36e0299061f894da19b6049fd37046))
+* **build:** extend build:cleanup to the derived release files ([764f9e9](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/764f9e95756f72fab3fd0d2dcf03a922479cc5ba))
+* **build:** skip csl validation when no csl file exists ([1ed7668](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/1ed76684fa1927dfb2bd1186fc2734f616f2b21d))
+* **build:** skip the preprint notes when no csl file exists ([d1b63e8](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/d1b63e8d0190d0e8ea24d322ce341b9f613a1b23))
+* **build:** swap the pdf atomically after a successful compile ([330096f](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/330096f2ab62e193f544986017fcabbb464c1adb))
+* **build:** validate the csl data against the official schema ([c60c663](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/c60c663ab6fd0f63a413fd081eb6d78952b7471e))
+* **dataplane:** adopt the one-way data model (SPEC-006 phase 0) ([02d33d3](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/02d33d38dc13e4743ffe2b57c3006c1f08b79687))
+* **keywords:** declare the printed keyword line and gate it against main.tex ([a93304c](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a93304c92298934fce3e972c2aef34961f4af374))
+* **release:** guard the published artifacts against the tag, locally ([cbdebdb](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/cbdebdb8ba8a82fce7b999511fe88a282444839d))
+* **release:** write the preprint version into the csl notes ([fe4af8e](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/fe4af8ec93ccdc425d23bf14d0220f1024ff8ff4))
+* **typography:** port the witnessblock form to the family ([4e806c1](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/4e806c1a364dc3aece9767cee049d31f8e246993))
+
+### Bug Fixes
+
+* **build:** derive the printed date from the content epoch ([37dad11](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/37dad11e9f3745ee9e222ea30b222c1e3d4e6b70))
+* **build:** find docker when the shell PATH has lost the system directories ([df2a7f2](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/df2a7f2c51ae221c88545892b030426b594b16ed))
+* **build:** keep the versioned pdf when the metadata sync purges the tree ([a6353ff](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a6353ffbc4e5f9508e07c29f56de7d1cc0a16ff1))
+* **build:** retry a spawn-level latexmk failure and name its cause ([d2d0e7b](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/d2d0e7b8a6e9453802643a027a4aba762746ebd2))
+* **citations:** adopt the canonical keys (03) ([7583c98](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/7583c98a7a3833cd5763c21b59f7b4750fd7b5fd))
+* **citations:** adopt the canonical keys (03) ([3030757](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/30307571a1c290b25e0b13e7d93f4d4103532c61))
+* **citations:** adopt the canonical keys (03) ([b479190](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/b4791900597fd8cb9a78f721633aa7986984d406))
+* **citations:** adopt the canonical keys (03) ([a19813f](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a19813f070e950dccd029b9f1a0b7b0a3931284b))
+* **citations:** normalize the notes of our own preprints ([a14e19b](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a14e19bc1ca222ca1db4746d16f5746d48a09706))
+* **citations:** repair the entries the schema flags ([47d01d3](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/47d01d3b9bc2c06fd528688d7bd0cb82b989867a))
+* **citations:** set the real venues of the unverified entries ([efaf2bf](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/efaf2bf785db5b52761cdc817c9c5f417f21cc4a))
+* **citations:** use article for preprints per csl appendix iii ([0437057](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/04370572315237ed8ab7fb8377dbceb206e40431))
+* **citations:** use the canonical title of the companion ([fe58f45](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/fe58f45ec730cb004eee905680c63c4dd011aa5a))
+* **figures:** make every figure independent of what ran before it ([7fe61d0](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/7fe61d0cd916623be28f1b81b0652aed69d24e74))
+* **figures:** pin the figure epoch so a release cannot drift the artifacts ([a6846df](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a6846dfd67d4fd735c43216ce21448cfcd0069bf))
+* **manifest:** validate the exclusion registry and name the whole family ([6d386f9](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/6d386f993a84d3dce7e7d61d343f58f3bf2a6d86))
+* **paper:** date the page from the first Zenodo deposit ([a063548](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a063548ef9db986704e51d9a9545e0dbc1e0182c))
+* **paper:** state the certification instead of proving in lean ([5cf4f6d](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/5cf4f6ddd164596834645a8dd8c9927265420da1))
+* **release:** date the release artifact by the release commit ([014e768](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/014e768fed4841f9c321626f05c8a21fcaddb2e3))
+* **release:** point the preprint notes at the canonical citation keys ([34c06ad](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/34c06ada51be577a6a237609ef4956ab1b2b01cc))
+* **release:** run non-interactive by design and keep the config loadable ([8136dd5](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/8136dd5c7f6f80b74edb27e5ad2dae5bb8671444))
+* **typography:** keep the scope note of a witness block out of the mark's colour ([7832d95](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/7832d954cde44ea68569e130b37ed9306f3ea06d))
+* **witness:** execute beta option A ([c09dd3c](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/c09dd3c2316e6d888c9721e9be1db69dae39db8d))
+* **witness:** stop using marks as verbs ([5ec0283](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/5ec02838f1f3096897f746ca7e00eb7031a772dc)), closes [A1#17](https://github.com/omega-pcf/A1/issues/17) [A2#4](https://github.com/omega-pcf/A2/issues/4)
+
 ## [1.3.0](https://github.com/omega-pcf/03-crystalline-worldsheet/compare/v1.2.1...v1.3.0) (2026-11-28)
 
 ### Features
