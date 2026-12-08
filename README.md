@@ -88,6 +88,7 @@ For comprehensive environment setup — Node.js/pnpm, Python/uv, Lean 4 — plea
 ```bash
 pnpm build            # produces build/document-v<version>.pdf
 pnpm build:full       # figures + build
+pnpm metadata      # metadata only: re-render CITATION.cff + .zenodo.json, no LaTeX
 ```
 
 > [!IMPORTANT]

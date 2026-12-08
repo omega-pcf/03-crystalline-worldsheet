@@ -3,8 +3,7 @@
 This document describes how citations flow from a single source of truth to
 the PDF, CITATION.cff, and .zenodo.json, and the conventions for adding new
 references. It applies to every paper repository in this family
-(01-hilbert-polya, 02-odd-zeta, 03-crystalline-worldsheet, 04-mersenne-cr,
-05-granularity); the pipeline scripts are byte-identical across them.
+(the pipeline scripts are byte-identical across them).
 
 ## 1. Single source of truth
 
@@ -40,7 +39,7 @@ pnpm run build
 Order of operations (`scripts/build.ts`):
 
 1. `cleanupOldVersions` — clears `build/`.
-2. `syncCitationMetadata` — reads `citation.csl.json`, writes
+2. `syncCitationMetadata` — reads `package.json` and `citation.csl.json`, writes
    `src/bibliography.bib` (BibLaTeX, keys renamed to the CSL `id`s), updates
    `CITATION.cff` and `.zenodo.json`.
 3. `compilePDF` — `latexmk -pdf` inside Docker (`kjarosh/latex:2024.4-full`),
@@ -158,5 +157,5 @@ writing rules (§6.5), the quantified inline / own-line criterion
 the witness gates (§6.8) — and this repository states no rule of its
 own. The applied state of this repository lives in
 [`docs/reports/`](reports/README.md), the census of its marks in
-[`docs/witness-inventory.md`](witness-inventory.md), and one row per
+[`docs/generated/witness-inventory.md`](generated/witness-inventory.md), and one row per
 open question in [`docs/witness-decisions.md`](witness-decisions.md).
