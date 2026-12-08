@@ -91,7 +91,7 @@ pnpm build:full       # figures + build
 ```
 
 > [!IMPORTANT]
-> - **Metadata Flow:** `citation.csl.json` → `src/bibliography.bib` → `CITATION.cff` → `.zenodo.json` during build.
+> - **Metadata Flow:** `package.json` + `citation.csl.json` → `CITATION.cff` + `.zenodo.json`; `citation.csl.json` → `src/bibliography.bib` during build.
 > - **Figures:** `pnpm run generate:figures` populates `images/` before `pdflatex` runs.
 > - **Verification:** `build` produces the PDF; proof verification is `pnpm run validate`.
 
