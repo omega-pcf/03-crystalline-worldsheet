@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.5.0](https://github.com/omega-pcf/03-crystalline-worldsheet/compare/v1.4.1...v1.5.0) (2026-12-10)
+
+### Features
+
+* **deposit:** add the Figshare mirror dataplane (SPEC-006 phase 2) ([0225ec3](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/0225ec330230b4c661225902ce6a683455df4b8c))
+* **deposit:** source the Dataverse contact email from package.json ([a8dbbeb](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/a8dbbebc5cd788e7ffadd499b001d3ffd3435ce9))
+
+### Bug Fixes
+
+* **deposit:** pin the live catalog hosts in the test ([b7e9ff8](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/b7e9ff82b39b8c92157cb1292553e4e669217abb))
+* **deposit:** point Harvard at omega-pcf and Recherche at its entrepot host ([cd81d6a](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/cd81d6a4709d1894bacf28008e1ebb24068d62f8))
+* **deposit:** read the Dataverse upload response in its real shape ([0e3bcd8](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/0e3bcd81df08f62b2b77e9fc627c76449a2eeb15))
+* **deposit:** tolerate gated Dataverse endpoints instead of failing ([3d8a546](https://github.com/omega-pcf/03-crystalline-worldsheet/commit/3d8a54661abf6d17fbdd6fb0b24768eae2aa1c5b))
+
 ## [1.4.1](https://github.com/omega-pcf/03-crystalline-worldsheet/compare/v1.4.0...v1.4.1) (2026-12-08)
 
 ### Bug Fixes
