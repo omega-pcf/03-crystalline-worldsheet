@@ -18,7 +18,7 @@ Measured over the tracked manuscript sources (`main.tex` and `src/**/*.tex`) —
 | inline `\witness[ids]{N}` | 17 |
 | inline `\witness{P}` (bare) | 0 |
 | inline `\witness{N}` (bare) | 0 |
-| `\witness[\testref{…}]{N}` marks | 0 |
+| `\witness[\testref{…}]{N}` marks | 16 |
 
 Ids carried by `N` marks: **21 ids over 19 distinct**.
 
@@ -32,7 +32,7 @@ Ids carried by `N` marks: **21 ids over 19 distinct**.
 | `\LeanCW` | 0 |
 | `\leanline` | 0 |
 | `\code` | 0 |
-| `\testref` | 0 |
+| `\testref` | 17 |
 | `\witness` | 224 |
 | `\witnessblock` | 0 |
 

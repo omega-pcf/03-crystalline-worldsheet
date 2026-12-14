@@ -323,7 +323,7 @@ The UV fixed point forces the invariants:
   \beta_g(g^{*},\lambda^{*})=0\;\Longleftrightarrow\;\epsz\Mpcf=\pi .
 \end{equation}
 The right-hand side is derived and proved in \S\ref*{ssec:construction} as
-\eqref{certainty_product} and here as \witness[eps0\_Mpcf\_pi]{P}. It is checked numerically \witness[certainty\_product]{N}; the equivalence itself is
+\eqref{certainty_product} and here as \witness[eps0\_Mpcf\_pi]{P}. It is checked numerically \witness[\testref{test\_certainty\_product}]{N}; the equivalence itself is
 this section's one input, the bridge between the gauge running and the tower's algebra.
 \end{assumption}
 The quantisation is in powers of $\golden$, and the identity that closes it is
@@ -495,7 +495,7 @@ so the cumulative back-reaction up to level $k$ is $\sum_{\sigma\le k}\Nmodes(\s
 $3,8,16,29,50,84,140$ for $k=0,\dots,6$ \witness[backreaction\_cumulative]{P}. The gravitational side and the string side are here the
 same computation: \eqref{eq:israel} ties the extrinsic curvature to the shell tension, and
 \eqref{shell_tension_from_mode_count} ties that tension to the mode count, so what curves the geometry is the
-number of bits the level carries, verified numerically, \witness[shell\_tension\_from\_mode\_count]{N}.
+number of bits the level carries, verified numerically, \witness[\testref{test\_lambda\_eq\_nmodes\_over\_mpcf}]{N}.
 \end{remark}
 
 \noindent The cosmological constant is determined, not chosen:
@@ -586,7 +586,7 @@ holographic area factor. The Fisher information per eigenvalue is
 $F_{\Om}=4\muthree^{2}=1$ bit; the three eigenvalues give $3F_{\Om}=3=c$, the
 central charge of \S\ref{ssec:object}; and the objectivity threshold
 $f_{\mathrm{crit}}=\muthree=\tfrac12$ is the maximum-entropy point $H(\tfrac12)=1$ bit
-(Proposition~\ref{entropy_max_at_half}) \witness[entropy\_max\_at\_half]{N}.
+(Proposition~\ref{entropy_max_at_half}) \witness[\testref{test\_max\_at\_half}]{N}.
 
 \witness[binary\_entropy\_half, S\_tower\_recurrence]{P}
 \end{proposition}
@@ -672,7 +672,7 @@ $D=4$ worldsheet (conformal there).
 \end{proposition}
 
 \begin{theorem}[The Landau--Lifshitz energy of the field]\label{thm:LL-energy}
-On the de~Sitter background \eqref{eq:ets-metric} with $\GN=\muthree=\tfrac12$, the Landau--Lifshitz complex $(-g)(T^{\mu\nu}+t_{\mathrm{LL}}^{\mu\nu})=\tfrac1{16\pi\GN}\partial_\alpha\partial_\beta H^{\mu\alpha\nu\beta}$ has vanishing energy density---its $00$ component is zero, the net energy of matter and field balancing, the classical face of the entanglement equilibrium $\delta S=0$ of Theorem~\ref{thm:obs-jacobson}---while its spatial components $-2H^{2}e^{4Ht}/\pi$ do not vanish, as de~Sitter is not static (the standard complex differs from the physical vacuum pressure by the $\Lambda$-term the pseudotensor requires for $\Lambda\neq0$). The gravitational energy is a definite boundary charge: the energy in the Hubble volume $\rho_\Lambda V_H=1/H=T_{\mathrm{GH}}\,S_{\mathrm{GH}}$ is the first law of de~Sitter, and the Komar/Landau--Lifshitz charge of the horizon $\kappa A/(8\pi\GN)$ gives the same $1/H$. The modulus $\muthree=\tfrac12$ is the ratio $T_{\mathrm{GH}}/T_{\mathrm{local}}$ of horizon and local temperatures. The gravitational field energy---absent from $\nabla^{A}T_{AB}=0$ (Proposition~\ref{prop:obs-matter})---is thus fixed, the energy conjugate to the tower entropy $S(\sigma)$ by the first law \witness[landauer\_energy\_per\_bit]{N}.
+On the de~Sitter background \eqref{eq:ets-metric} with $\GN=\muthree=\tfrac12$, the Landau--Lifshitz complex $(-g)(T^{\mu\nu}+t_{\mathrm{LL}}^{\mu\nu})=\tfrac1{16\pi\GN}\partial_\alpha\partial_\beta H^{\mu\alpha\nu\beta}$ has vanishing energy density---its $00$ component is zero, the net energy of matter and field balancing, the classical face of the entanglement equilibrium $\delta S=0$ of Theorem~\ref{thm:obs-jacobson}---while its spatial components $-2H^{2}e^{4Ht}/\pi$ do not vanish, as de~Sitter is not static (the standard complex differs from the physical vacuum pressure by the $\Lambda$-term the pseudotensor requires for $\Lambda\neq0$). The gravitational energy is a definite boundary charge: the energy in the Hubble volume $\rho_\Lambda V_H=1/H=T_{\mathrm{GH}}\,S_{\mathrm{GH}}$ is the first law of de~Sitter, and the Komar/Landau--Lifshitz charge of the horizon $\kappa A/(8\pi\GN)$ gives the same $1/H$. The modulus $\muthree=\tfrac12$ is the ratio $T_{\mathrm{GH}}/T_{\mathrm{local}}$ of horizon and local temperatures. The gravitational field energy---absent from $\nabla^{A}T_{AB}=0$ (Proposition~\ref{prop:obs-matter})---is thus fixed, the energy conjugate to the tower entropy $S(\sigma)$ by the first law \witness[\testref{test\_energy\_per\_bit}]{N}.
 
 \witness[ds\_first\_law, energy\_is\_inv\_H, komar\_first\_law, mu3\_temp\_ratio, LL\_spatial\_ne\_zero]{P}
 \end{theorem}\begin{remark}[The G--$\Lambda$ interval: $\Lambda$ is determined, not selected]
@@ -1050,7 +1050,7 @@ The five squares commute, and the relation they express is a \emph{limit} one: B
 continuous entropic gravity is the continuum limit of the discrete accumulation of
 \S\ref{ssec:accum}---D2 is exactly that limit, the floor removed. What the present framework adds
 to her axis is the quantity it leaves free, the \emph{rate}: the growth is golden, $\golden$ per
-level, the Fibonacci quantum dimension (Corollary~\ref{golden_growth_per_level}) \witness[golden\_growth\_per\_level]{N}.
+level, the Fibonacci quantum dimension (Corollary~\ref{golden_growth_per_level}) \witness[\testref{TestTowerModes::test\_ratio\_is\_phi}]{N}.
 D3 follows from \S\ref{ssec:construction} \witness[binary\_entropy\_half]{P}.
 \end{proposition}
 \begin{proof}
@@ -1568,7 +1568,7 @@ duality that protects its gap is the reflection already proved in \S2.
 \begin{theorem}[The confining spectrum is $\zeta$]\label{thm:confining}
 The confining glueball spectrum is the closed charged bridges on the tower: the Regge tower
 $=$ Euler product $=\zeta$ (Proposition~\ref{veneziano_regge_euler}), the charge carried by the bridges
-(\S\ref{ssec:susy}) \witness[veneziano\_regge\_euler]{N}.
+(\S\ref{ssec:susy}) \witness[\testref{test\_dirichlet\_eq\_zeta}]{N}.
 
 \witness[regge\_tower\_is\_euler\_product, regge\_dirichlet\_eq\_zeta]{P}
 
@@ -1592,7 +1592,7 @@ with it the gap
   \sigma_{\mathrm{tension}}=q_m^{2}V>0,\qquad \Delta_{\mathrm{colour}}=\sqrt{\sigma_{\mathrm{tension}}}>0 .
 \end{equation}
 At the self-dual point $\tau=i$ the electric and magnetic gaps coincide, so the gap is invariant
-under the duality that relates strong and weak coupling. The dual-superconductor mechanism, verified numerically (\witness[string\_tension\_positive]{N}),
+under the duality that relates strong and weak coupling. The dual-superconductor mechanism, verified numerically (\witness[\testref{TestColourGap::test\_positive}]{N}),
 is \cite{KogutSusskind} ('t~Hooft--Mandelstam).
 \end{proposition}
 \begin{proposition}[The tension is welded to the tower]\label{prop:tension-weld}

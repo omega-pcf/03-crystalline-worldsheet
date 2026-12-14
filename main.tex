@@ -188,6 +188,14 @@
     \tl_use:N \l__tier_src_tl
   }
 \ExplSyntaxOff
+% THE TEST ANCHOR (docs/witness-contract.md §6.1 "P and N, with \testref as
+% the test anchor" and §6.5 rule 4): the name of the test of this suite that
+% checks the number the mark sits on, folded into the tag as
+% \witness[\testref{test_x}]{N}.  It normalises its own argument at its own
+% level -- \tierids above does not descend into brace groups, so the group
+% this macro wraps is left to it -- and prints in the same small tt as the
+% other ids of a bracket.
+\providecommand{\testref}[1]{{\upshape\small\ttfamily\tierids{#1}}}
 % The character-shape grammar of the contract (docs/witness-contract.md
 % §6.4: a \testref, or raw names with \_ or ',', anything else an error) is
 % NOT installed here, and no longer needs to be: it rejected the ids this

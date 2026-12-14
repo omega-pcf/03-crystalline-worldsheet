@@ -42,7 +42,8 @@ tests/
 │                          Euler/Dedekind products, Gell-Mann matrices, zeta
 │                          zeros, random null vectors, …
 ├── test_witness_census.py every \witness[…]{N} key of the
-│                          manuscript is a real \label and is named by a test
+│                          manuscript resolves: a \testref{…} anchor to a
+│                          node of this suite, a bare key to a real \label
 └── test_*.py              one module per section of the paper
 ```
 
@@ -56,7 +57,10 @@ working at 40 mpmath digits does not rebuild the constants at its own precision.
 * **Docstrings name the manuscript tag** they back — `certainty_product`,
   `prop:pcf-norms`, `basel_zeta_two` — so a witness key can be grepped from
   `tests/` and a test can be found from a tag. `test_witness_census.py` enforces
-  this for every numerical witness.
+  this for every numerical witness. An `N` mark whose claim a test verifies
+  carries that test's node id in the tag itself,
+  `\witness[\testref{test_x}]{N}` (contract §6.5 rule 4), and the census
+  resolves the anchor to the node that defines it.
 * **Assertions cite figures the manuscript prints.** A number that is not in
   `src/chapters/*.tex` is either derived here or marked `AD_HOC` in
   `constants.py` with a note on why the value does not affect the conclusion.
