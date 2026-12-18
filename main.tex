@@ -10,6 +10,17 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+% Free-text payload fields are carried verbatim from citation.csl.json into
+% src/bibliography.bib (the syncBibtex root fix); pdflatex has no default
+% mapping for these codepoints either.
+\DeclareUnicodeCharacter{03B6}{\ensuremath{\zeta}}
+\DeclareUnicodeCharacter{03C6}{\ensuremath{\varphi}}
+\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
+\DeclareUnicodeCharacter{1D53D}{\ensuremath{\mathbb{F}}}
+\DeclareUnicodeCharacter{2081}{\textsubscript{1}}
+\DeclareUnicodeCharacter{03C7}{\ensuremath{\chi}}
+\DeclareUnicodeCharacter{03B1}{\ensuremath{\alpha}}
+\DeclareUnicodeCharacter{221E}{\ensuremath{\infty}}
 \usepackage[margin=1in]{geometry}
 \usepackage{mathtools}
 \usepackage{amssymb}
