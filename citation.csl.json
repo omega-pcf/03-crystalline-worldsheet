@@ -20,7 +20,8 @@
     "container-title-short": "JHEP",
     "volume": "10",
     "page": "034",
-    "DOI": "10.1088/1126-6708/2001/10/034"
+    "DOI": "10.1088/1126-6708/2001/10/034",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Susskind95",
@@ -43,7 +44,8 @@
     "container-title-short": "J. Math. Phys.",
     "volume": "36",
     "page": "6377",
-    "DOI": "10.1063/1.531249"
+    "DOI": "10.1063/1.531249",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Maldacena98",
@@ -66,7 +68,8 @@
     "container-title-short": "Adv. Theor. Math. Phys.",
     "volume": "2",
     "page": "231",
-    "DOI": "10.1023/A:1026654312961"
+    "DOI": "10.1023/A:1026654312961",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "SusskindWitten98",
@@ -91,7 +94,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.hep-th/9805114",
-    "URL": "https://arxiv.org/abs/hep-th/9805114"
+    "URL": "https://arxiv.org/abs/hep-th/9805114",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "KS00",
@@ -118,7 +122,8 @@
     "container-title-short": "JHEP",
     "volume": "08",
     "page": "052",
-    "DOI": "10.1088/1126-6708/2000/08/052"
+    "DOI": "10.1088/1126-6708/2000/08/052",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Witten01dS",
@@ -139,7 +144,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.hep-th/0106109",
-    "URL": "https://arxiv.org/abs/hep-th/0106109"
+    "URL": "https://arxiv.org/abs/hep-th/0106109",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "CLPW22",
@@ -173,7 +179,8 @@
     "container-title": "Journal of High Energy Physics",
     "container-title-short": "JHEP",
     "volume": "02",
-    "page": "082"
+    "page": "082",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Susskind03",
@@ -202,7 +209,7 @@
     "page": "247-266",
     "publisher": "Cambridge University Press",
     "DOI": "10.1017/CBO9781107050990.018",
-    "note": "arXiv:hep-th/0302219"
+    "note": "arXiv:hep-th/0302219. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "BoussoPolchinski00",
@@ -230,7 +237,8 @@
     "volume": "06",
     "page": "006",
     "URL": "https://arxiv.org/abs/hep-th/0004134",
-    "DOI": "10.1088/1126-6708/2000/06/006"
+    "DOI": "10.1088/1126-6708/2000/06/006",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Douglas03",
@@ -254,7 +262,8 @@
     "volume": "05",
     "page": "046",
     "URL": "https://arxiv.org/abs/hep-th/0303194",
-    "DOI": "10.1088/1126-6708/2003/05/046"
+    "DOI": "10.1088/1126-6708/2003/05/046",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "BoussoSusskind11",
@@ -282,7 +291,8 @@
     "volume": "85",
     "page": "045007",
     "URL": "https://arxiv.org/abs/1105.3796",
-    "DOI": "10.1103/PhysRevD.85.045007"
+    "DOI": "10.1103/PhysRevD.85.045007",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "SSS19",
@@ -311,7 +321,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.1903.11115",
-    "URL": "https://arxiv.org/abs/1903.11115"
+    "URL": "https://arxiv.org/abs/1903.11115",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "Cooper2026",
@@ -336,7 +347,7 @@
     "issue": "08",
     "page": "212",
     "DOI": "10.1007/JHEP08(2026)212",
-    "note": "arXiv:2602.12265"
+    "note": "arXiv:2602.12265. Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "lawvere69",
@@ -359,7 +370,8 @@
     "volume": "92",
     "page": "134",
     "DOI": "10.1007/BFb0080769",
-    "publisher": "North-Holland"
+    "publisher": "North-Holland",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "yanofsky03",
@@ -381,7 +393,8 @@
     "container-title": "Bulletin of Symbolic Logic",
     "volume": "9",
     "page": "362",
-    "DOI": "10.2178/bsl/1058448677"
+    "DOI": "10.2178/bsl/1058448677",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "martinlof75",
@@ -403,7 +416,8 @@
     "container-title": "Logic Colloquium '73",
     "publisher": "North-Holland",
     "publisher-place": "Amsterdam",
-    "page": "73–118"
+    "page": "73–118",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "priest79",
@@ -426,7 +440,8 @@
     "container-title-short": "J. Philos. Logic",
     "volume": "8",
     "page": "219",
-    "DOI": "10.1007/BF00258428"
+    "DOI": "10.1007/BF00258428",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "russell08",
@@ -449,7 +464,8 @@
     "container-title-short": "Amer. J. Math.",
     "volume": "30",
     "page": "222",
-    "DOI": "10.2307/2272708"
+    "DOI": "10.2307/2272708",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "tarski52",
@@ -472,7 +488,8 @@
     },
     "edition": "2nd",
     "publisher": "University of California Press",
-    "publisher-place": "Berkeley"
+    "publisher-place": "Berkeley",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "huerta2018m",
@@ -499,7 +516,8 @@
     "container-title-short": "Lett. Math. Phys.",
     "volume": "108",
     "page": "2695",
-    "DOI": "10.1007/s11005-018-1110-z"
+    "DOI": "10.1007/s11005-018-1110-z",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Witten95",
@@ -523,7 +541,8 @@
     "volume": "443",
     "page": "85",
     "URL": "https://arxiv.org/abs/hep-th/9503124",
-    "DOI": "10.1016/0550-3213(95)00158-O"
+    "DOI": "10.1016/0550-3213(95)00158-O",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "connes98",
@@ -554,7 +573,8 @@
     "container-title-short": "JHEP",
     "volume": "02",
     "page": "003",
-    "DOI": "10.1088/1126-6708/1998/02/003"
+    "DOI": "10.1088/1126-6708/1998/02/003",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Barthes53",
@@ -574,7 +594,8 @@
       ]
     },
     "publisher": "Seuil",
-    "publisher-place": "Paris"
+    "publisher-place": "Paris",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Hurwitz1891",
@@ -596,7 +617,8 @@
     "container-title": "Mathematische Annalen",
     "container-title-short": "Math. Ann.",
     "volume": "39",
-    "page": "279"
+    "page": "279",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "manin04",
@@ -618,7 +640,8 @@
     "container-title": "The Legacy of Niels Henrik Abel",
     "publisher": "Springer",
     "publisher-place": "Berlin",
-    "page": "685–727"
+    "page": "685–727",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "manin13",
@@ -641,7 +664,8 @@
     "volume": "5",
     "page": "313",
     "URL": "https://arxiv.org/abs/1312.5160",
-    "DOI": "10.1134/S2070046613040055"
+    "DOI": "10.1134/S2070046613040055",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Elvang2026",
@@ -661,7 +685,8 @@
         "given": "R."
       }
     ],
-    "URL": "https://arxiv.org/abs/2601.11705"
+    "URL": "https://arxiv.org/abs/2601.11705",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Veneziano",
@@ -684,7 +709,8 @@
     "container-title-short": "Nuovo Cim. A",
     "volume": "57",
     "page": "190",
-    "DOI": "10.1007/BF02824451"
+    "DOI": "10.1007/BF02824451",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "LaportaRemiddi96",
@@ -711,7 +737,8 @@
     "container-title-short": "Phys. Lett. B",
     "volume": "379",
     "page": "283",
-    "DOI": "10.1016/0370-2693(96)00439-X"
+    "DOI": "10.1016/0370-2693(96)00439-X",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "HartnollYang25",
@@ -738,7 +765,8 @@
     "container-title-short": "JHEP",
     "volume": "07",
     "page": "281",
-    "URL": "https://arxiv.org/abs/2502.02661"
+    "URL": "https://arxiv.org/abs/2502.02661",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "DeClerckHartnollYang25",
@@ -769,7 +797,8 @@
     "container-title-short": "JHEP",
     "volume": "11",
     "page": "160",
-    "URL": "https://arxiv.org/abs/2507.08788"
+    "URL": "https://arxiv.org/abs/2507.08788",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Julia90",
@@ -791,7 +820,8 @@
     "container-title": "Number Theory and Physics",
     "publisher": "Springer",
     "publisher-place": "Berlin",
-    "page": "276"
+    "page": "276",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Montgomery73",
@@ -813,7 +843,8 @@
     "container-title": "Proceedings of Symposia in Pure Mathematics",
     "container-title-short": "Proc. Symp. Pure Math.",
     "volume": "24",
-    "page": "181"
+    "page": "181",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Odlyzko87",
@@ -835,7 +866,8 @@
     "container-title": "Mathematics of Computation",
     "container-title-short": "Math. Comp.",
     "volume": "48",
-    "page": "273"
+    "page": "273",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "buium05",
@@ -857,7 +889,8 @@
     "collection-title": "Mathematical Surveys and Monographs",
     "volume": "118",
     "publisher": "American Mathematical Society",
-    "publisher-place": "Providence, RI, USA"
+    "publisher-place": "Providence, RI, USA",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "pacioli1509",
@@ -875,7 +908,8 @@
           1509
         ]
       ]
-    }
+    },
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Pletser2018",
@@ -887,7 +921,8 @@
         "given": "V."
       }
     ],
-    "URL": "https://arxiv.org/abs/1801.01369"
+    "URL": "https://arxiv.org/abs/1801.01369",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Jagannathan2021",
@@ -909,7 +944,8 @@
     "container-title": "Reviews of Modern Physics",
     "container-title-short": "Rev. Mod. Phys.",
     "volume": "93",
-    "page": "045001"
+    "page": "045001",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Jedrkiewicz2018",
@@ -928,7 +964,8 @@
       ]
     },
     "container-title": "Scientific Reports",
-    "container-title-short": "Sci. Rep."
+    "container-title-short": "Sci. Rep.",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Sonnino2024",
@@ -948,7 +985,8 @@
     },
     "container-title": "Axioms",
     "volume": "13",
-    "page": "862"
+    "page": "862",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Apery",
@@ -969,7 +1007,8 @@
     },
     "container-title": "Astérisque",
     "volume": "61",
-    "page": "11"
+    "page": "11",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "gonzalez26oddzeta",
@@ -1003,7 +1042,7 @@
     "container-title": "Zenodo",
     "DOI": "10.5281/zenodo.19492791",
     "URL": "https://doi.org/10.5281/zenodo.19492791",
-    "note": "Preprint"
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "gonzalez26mersenne",
@@ -1034,7 +1073,7 @@
         ]
       ]
     },
-    "note": "Preprint",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; fields match.",
     "container-title": "Zenodo",
     "DOI": "10.5281/zenodo.21681394",
     "URL": "https://doi.org/10.5281/zenodo.21681394"
@@ -1075,7 +1114,7 @@
     "container-title": "Zenodo",
     "DOI": "10.5281/zenodo.17619486",
     "URL": "https://doi.org/10.5281/zenodo.17619486",
-    "note": "Preprint"
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "Kiely26",
@@ -1117,7 +1156,8 @@
     "container-title": "Physical Review A",
     "container-title-short": "Phys. Rev. A",
     "volume": "113",
-    "page": "022403"
+    "page": "022403",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Jacobson1995",
@@ -1140,7 +1180,8 @@
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "75",
     "page": "1260",
-    "URL": "https://arxiv.org/abs/gr-qc/9504004"
+    "URL": "https://arxiv.org/abs/gr-qc/9504004",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Jacobson2016",
@@ -1163,7 +1204,8 @@
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "116",
     "page": "201101",
-    "URL": "https://arxiv.org/abs/1505.04753"
+    "URL": "https://arxiv.org/abs/1505.04753",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Verlinde2011",
@@ -1186,7 +1228,8 @@
     "container-title-short": "JHEP",
     "volume": "04",
     "page": "029",
-    "URL": "https://arxiv.org/abs/1001.0785"
+    "URL": "https://arxiv.org/abs/1001.0785",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Verlinde2017",
@@ -1209,7 +1252,8 @@
     "container-title-short": "SciPost Phys.",
     "volume": "2",
     "page": "016",
-    "URL": "https://arxiv.org/abs/1611.02269"
+    "URL": "https://arxiv.org/abs/1611.02269",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Landauer61",
@@ -1232,7 +1276,8 @@
     "container-title-short": "IBM J. Res. Dev.",
     "volume": "5",
     "page": "183",
-    "DOI": "10.1147/rd.53.0183"
+    "DOI": "10.1147/rd.53.0183",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Bekenstein73",
@@ -1255,7 +1300,8 @@
     "container-title-short": "Phys. Rev. D",
     "volume": "7",
     "page": "2333",
-    "DOI": "10.1103/PhysRevD.7.2333"
+    "DOI": "10.1103/PhysRevD.7.2333",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Hawking75",
@@ -1278,7 +1324,8 @@
     "container-title-short": "Commun. Math. Phys.",
     "volume": "43",
     "page": "199",
-    "DOI": "10.1007/BF02345020"
+    "DOI": "10.1007/BF02345020",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "GibbonsHawking77",
@@ -1305,7 +1352,8 @@
     "container-title-short": "Phys. Rev. D",
     "volume": "15",
     "page": "2738",
-    "DOI": "10.1103/PhysRevD.15.2738"
+    "DOI": "10.1103/PhysRevD.15.2738",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "BrownHenneaux86",
@@ -1332,7 +1380,8 @@
     "container-title-short": "Commun. Math. Phys.",
     "volume": "104",
     "page": "207",
-    "DOI": "10.1007/BF01211590"
+    "DOI": "10.1007/BF01211590",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "GKP98",
@@ -1363,7 +1412,8 @@
     "container-title-short": "Phys. Lett. B",
     "volume": "428",
     "page": "105",
-    "DOI": "10.1016/S0370-2693(98)00377-3"
+    "DOI": "10.1016/S0370-2693(98)00377-3",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Witten98",
@@ -1386,7 +1436,8 @@
     "container-title-short": "Adv. Theor. Math. Phys.",
     "volume": "2",
     "page": "253",
-    "DOI": "10.4310/ATMP.1998.v2.n2.a2"
+    "DOI": "10.4310/ATMP.1998.v2.n2.a2",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "RyuTakayanagi06",
@@ -1412,7 +1463,8 @@
     "container-title": "Physical Review Letters",
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "96",
-    "page": "181602"
+    "page": "181602",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Obied18",
@@ -1445,7 +1497,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.1806.08362",
-    "URL": "https://arxiv.org/abs/1806.08362"
+    "URL": "https://arxiv.org/abs/1806.08362",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "Polchinski98",
@@ -1466,7 +1519,8 @@
     },
     "volume": "1",
     "publisher": "Cambridge University Press",
-    "publisher-place": "Cambridge"
+    "publisher-place": "Cambridge",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Huerta2019emerge",
@@ -1486,7 +1540,8 @@
       ]
     },
     "container-title": "LMS/EPSRC Durham Symposium on Higher Structures in M-theory",
-    "URL": "https://arxiv.org/abs/1903.02822"
+    "URL": "https://arxiv.org/abs/1903.02822",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "FiorenzaSatiSchreiber15",
@@ -1517,7 +1572,8 @@
     "container-title-short": "Int. J. Geom. Methods Mod. Phys.",
     "volume": "12",
     "page": "1550018",
-    "URL": "https://arxiv.org/abs/1308.5264"
+    "URL": "https://arxiv.org/abs/1308.5264",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "lawvere96unity",
@@ -1539,7 +1595,8 @@
     "container-title": "Applied Categorical Structures",
     "container-title-short": "Appl. Categ. Structures",
     "volume": "4",
-    "page": "167"
+    "page": "167",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "lawvere70quantifiers",
@@ -1561,7 +1618,8 @@
     "container-title": "Actes du Congrès International des Mathématiciens (Nice, 1970)",
     "publisher": "Gauthier-Villars",
     "publisher-place": "Paris",
-    "page": "329–334"
+    "page": "329–334",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "HoTTbook",
@@ -1580,7 +1638,8 @@
       ]
     },
     "publisher": "Institute for Advanced Study",
-    "publisher-place": "Princeton"
+    "publisher-place": "Princeton",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "AhrensKapulkinShulman15",
@@ -1611,7 +1670,8 @@
     "container-title-short": "Math. Struct. Comput. Sci.",
     "volume": "25",
     "page": "1010",
-    "DOI": "10.1017/S0960129514000486"
+    "DOI": "10.1017/S0960129514000486",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Gilbert19",
@@ -1646,7 +1706,8 @@
     "container-title-short": "Proc. ACM Program. Lang.",
     "volume": "3",
     "page": "3:1",
-    "DOI": "10.1145/3290316"
+    "DOI": "10.1145/3290316",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "vanDoorn18",
@@ -1667,7 +1728,8 @@
     },
     "publisher": "Carnegie Mellon University",
     "genre": "Ph.D. thesis",
-    "URL": "https://arxiv.org/abs/1808.10690"
+    "URL": "https://arxiv.org/abs/1808.10690",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "deMouraUllrich21",
@@ -1695,7 +1757,8 @@
     "volume": "12699",
     "page": "625",
     "DOI": "10.1007/978-3-030-79876-5_37",
-    "publisher": "Springer"
+    "publisher": "Springer",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "mathlib20",
@@ -1715,7 +1778,8 @@
     },
     "container-title": "Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs",
     "page": "367",
-    "DOI": "10.1145/3372885.3373824"
+    "DOI": "10.1145/3372885.3373824",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Schreiber13cohesive",
@@ -1736,7 +1800,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.1310.7930",
-    "URL": "https://arxiv.org/abs/1310.7930"
+    "URL": "https://arxiv.org/abs/1310.7930",
+    "note": "Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Oberarzbacher2013",
@@ -1757,7 +1822,8 @@
     },
     "container-title": "Estudios",
     "volume": "104",
-    "page": "81–91"
+    "page": "81–91",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Foucault66",
@@ -1777,7 +1843,8 @@
       ]
     },
     "publisher": "Gallimard",
-    "publisher-place": "Paris"
+    "publisher-place": "Paris",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Santos2020",
@@ -1799,7 +1866,8 @@
     "container-title": "Archai",
     "volume": "28",
     "page": "e02804",
-    "DOI": "10.14195/1984-249X_28_4"
+    "DOI": "10.14195/1984-249X_28_4",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "MaldacenaSusskind13",
@@ -1826,7 +1894,8 @@
     "container-title-short": "Fortschr. Phys.",
     "volume": "61",
     "page": "781",
-    "URL": "https://arxiv.org/abs/1306.0533"
+    "URL": "https://arxiv.org/abs/1306.0533",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "AMPS13",
@@ -1861,7 +1930,8 @@
     "container-title-short": "JHEP",
     "volume": "02",
     "page": "062",
-    "URL": "https://arxiv.org/abs/1207.3123"
+    "URL": "https://arxiv.org/abs/1207.3123",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Bell64",
@@ -1883,7 +1953,8 @@
     "container-title": "Physics",
     "volume": "1",
     "page": "195",
-    "DOI": "10.1103/PhysicsPhysiqueFizika.1.195"
+    "DOI": "10.1103/PhysicsPhysiqueFizika.1.195",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Leggett03",
@@ -1906,7 +1977,8 @@
     "container-title-short": "Found. Phys.",
     "volume": "33",
     "page": "1469",
-    "DOI": "10.1023/A:1026096313729"
+    "DOI": "10.1023/A:1026096313729",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Groblacher07",
@@ -1953,7 +2025,8 @@
     "volume": "446",
     "page": "871",
     "URL": "https://arxiv.org/abs/0704.2529",
-    "DOI": "10.1038/nature05677"
+    "DOI": "10.1038/nature05677",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "FreedmanClauser72",
@@ -1980,7 +2053,8 @@
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "28",
     "page": "938",
-    "DOI": "10.1103/PhysRevLett.28.938"
+    "DOI": "10.1103/PhysRevLett.28.938",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Aspect82",
@@ -2011,7 +2085,8 @@
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "49",
     "page": "1804",
-    "DOI": "10.1103/PhysRevLett.49.1804"
+    "DOI": "10.1103/PhysRevLett.49.1804",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Weihs98",
@@ -2050,7 +2125,8 @@
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "81",
     "page": "5039",
-    "DOI": "10.1103/PhysRevLett.81.5039"
+    "DOI": "10.1103/PhysRevLett.81.5039",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Nobel2022",
@@ -2067,7 +2143,8 @@
           2022
         ]
       ]
-    }
+    },
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Branciard07",
@@ -2111,7 +2188,8 @@
     "volume": "99",
     "page": "210407",
     "URL": "https://arxiv.org/abs/0708.0584",
-    "DOI": "10.1103/PhysRevLett.99.210407"
+    "DOI": "10.1103/PhysRevLett.99.210407",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "KT00",
@@ -2138,7 +2216,8 @@
     "container-title-short": "Nucl. Phys. B",
     "volume": "578",
     "page": "123",
-    "DOI": "10.1016/S0550-3213(00)00206-6"
+    "DOI": "10.1016/S0550-3213(00)00206-6",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "GrisalesHerrera",
@@ -2160,7 +2239,7 @@
     },
     "publisher": "Universidad del Tolima",
     "URL": "https://repository.ut.edu.co/entities/publication/8f90e22e-d00a-4341-ac57-651b89ae0f01",
-    "note": "Trabajo de grado, Facultad de Ciencias, Programa de Matemáticas con Énfasis en Estadística, Ibagué; directed by Arnold Oostra van Noppen; defended (acta, grade 4.3); repository category 'Tesis y Trabajos de Grado' (English: undergraduate thesis). The later Zenodo deposit 'Golden Prime Symmetry Theory' (2025-09-11, doi:10.5281/zenodo.17100303, typed 'journal article' by Zenodo) is a separate version."
+    "note": "Trabajo de grado, Facultad de Ciencias, Programa de Matemáticas con Énfasis en Estadística, Ibagué; directed by Arnold Oostra van Noppen; defended (acta, grade 4.3); repository category 'Tesis y Trabajos de Grado' (English: undergraduate thesis). The later Zenodo deposit 'Golden Prime Symmetry Theory' (2025-09-11, doi:10.5281/zenodo.17100303, typed 'journal article' by Zenodo) is a separate version. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "fgc:farish22",
@@ -2182,7 +2261,8 @@
     "container-title": "Transactions of the Cambridge Philosophical Society",
     "container-title-short": "Trans. Cambridge Philos. Soc.",
     "volume": "1",
-    "page": "1--20"
+    "page": "1--20",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Borger",
@@ -2203,7 +2283,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.0906.3146",
-    "URL": "https://arxiv.org/abs/0906.3146"
+    "URL": "https://arxiv.org/abs/0906.3146",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "dirichlet",
@@ -2223,7 +2304,8 @@
       ]
     },
     "container-title": "Abhandlungen der Königlichen Preußischen Akademie der Wissenschaften",
-    "page": "33--53"
+    "page": "33--53",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Riemann1859",
@@ -2243,7 +2325,8 @@
       ]
     },
     "container-title": "Monatsberichte der Berliner Akademie",
-    "page": "671--680"
+    "page": "671--680",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Jacobi1829",
@@ -2263,7 +2346,8 @@
       ]
     },
     "publisher": "Bornträger",
-    "publisher-place": "Königsberg"
+    "publisher-place": "Königsberg",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Tate1967",
@@ -2284,7 +2368,8 @@
     },
     "publisher": "Princeton University",
     "publisher-place": "Princeton",
-    "genre": "Ph.D. thesis"
+    "genre": "Ph.D. thesis",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "ConnesConsaniSite",
@@ -2311,7 +2396,8 @@
     "container-title-short": "Comptes Rendus Math.",
     "volume": "352",
     "page": "965--969",
-    "DOI": "10.1016/j.crma.2014.07.009"
+    "DOI": "10.1016/j.crma.2014.07.009",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "LopezPenaLorscheid",
@@ -2337,7 +2423,8 @@
     "container-title": "Mathematische Zeitschrift",
     "volume": "267",
     "page": "605--643",
-    "DOI": "10.1007/s00209-009-0638-0"
+    "DOI": "10.1007/s00209-009-0638-0",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Israel66",
@@ -2359,7 +2446,8 @@
     "container-title": "Il Nuovo Cimento",
     "volume": "44",
     "page": "1--14",
-    "DOI": "10.1007/BF02710419"
+    "DOI": "10.1007/BF02710419",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Frobenius1878",
@@ -2381,7 +2469,8 @@
     "container-title": "Journal für die reine und angewandte Mathematik",
     "container-title-short": "J. Reine Angew. Math.",
     "volume": "84",
-    "page": "1--63"
+    "page": "1--63",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "maturana1980",
@@ -2405,7 +2494,8 @@
       ]
     },
     "publisher": "D. Reidel",
-    "publisher-place": "Dordrecht"
+    "publisher-place": "Dordrecht",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "AlmheiriDongHarlow",
@@ -2436,7 +2526,8 @@
     "container-title-short": "JHEP",
     "volume": "04",
     "page": "163",
-    "DOI": "10.1007/JHEP04(2015)163"
+    "DOI": "10.1007/JHEP04(2015)163",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "ArkaniHamedTrnka",
@@ -2463,7 +2554,8 @@
     "container-title-short": "JHEP",
     "volume": "10",
     "page": "030",
-    "DOI": "10.1007/JHEP10(2014)030"
+    "DOI": "10.1007/JHEP10(2014)030",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "ABHY18",
@@ -2498,7 +2590,8 @@
     "container-title-short": "JHEP",
     "volume": "05",
     "page": "096",
-    "DOI": "10.1007/JHEP05(2018)096"
+    "DOI": "10.1007/JHEP05(2018)096",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "AHL19",
@@ -2529,7 +2622,8 @@
     "container-title-short": "JHEP",
     "volume": "02",
     "page": "069",
-    "DOI": "10.1007/JHEP02(2021)069"
+    "DOI": "10.1007/JHEP02(2021)069",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "BCJ",
@@ -2560,7 +2654,8 @@
     "container-title-short": "Phys. Rev. Lett.",
     "volume": "105",
     "page": "061602",
-    "DOI": "10.1103/PhysRevLett.105.061602"
+    "DOI": "10.1103/PhysRevLett.105.061602",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "BengtssonZyczkowski",
@@ -2584,7 +2679,8 @@
       ]
     },
     "publisher": "Cambridge University Press",
-    "publisher-place": "Cambridge"
+    "publisher-place": "Cambridge",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Bianconi",
@@ -2606,7 +2702,8 @@
     "container-title": "Physical Review D",
     "DOI": "10.1103/PhysRevD.111.066001",
     "volume": "111",
-    "page": "066001"
+    "page": "066001",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "ConwaySloane",
@@ -2631,7 +2728,8 @@
     },
     "publisher": "Springer",
     "publisher-place": "New York",
-    "DOI": "10.1007/978-1-4757-6568-7"
+    "DOI": "10.1007/978-1-4757-6568-7",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "FZ",
@@ -2657,7 +2755,8 @@
     "container-title": "Inventiones Mathematicae",
     "volume": "154",
     "page": "63--121",
-    "DOI": "10.1007/s00222-003-0302-y"
+    "DOI": "10.1007/s00222-003-0302-y",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "GGSA",
@@ -2681,7 +2780,8 @@
       ]
     },
     "publisher": "Cambridge University Press",
-    "publisher-place": "Cambridge"
+    "publisher-place": "Cambridge",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "KodamaWilliams",
@@ -2707,7 +2807,8 @@
     "container-title": "Inventiones Mathematicae",
     "volume": "198",
     "page": "637--699",
-    "DOI": "10.1007/s00222-014-0506-3"
+    "DOI": "10.1007/s00222-014-0506-3",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "KogutSusskind",
@@ -2733,7 +2834,8 @@
     "container-title": "Physical Review D",
     "volume": "11",
     "page": "395",
-    "DOI": "10.1103/PhysRevD.11.395"
+    "DOI": "10.1103/PhysRevD.11.395",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Martin",
@@ -2753,7 +2855,8 @@
       ]
     },
     "URL": "https://arxiv.org/abs/hep-ph/9709356",
-    "DOI": "10.1142/S0217751X09033232"
+    "DOI": "10.1142/S0217751X09033232",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "OsterwalderSchrader",
@@ -2779,7 +2882,8 @@
     "container-title": "Communications in Mathematical Physics",
     "volume": "31",
     "page": "83--112",
-    "DOI": "10.1007/BF01645738"
+    "DOI": "10.1007/BF01645738",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Postnikov",
@@ -2800,7 +2904,8 @@
     },
     "container-title": "arXiv",
     "DOI": "10.48550/arXiv.math/0609764",
-    "URL": "https://arxiv.org/abs/math/0609764"
+    "URL": "https://arxiv.org/abs/math/0609764",
+    "note": "Registry check: DataCite, 2026-12-20; fields match."
   },
   {
     "id": "Scott",
@@ -2823,7 +2928,8 @@
     "container-title-short": "Proc. LMS",
     "volume": "92",
     "page": "345--380",
-    "DOI": "10.1112/S0024611506015747"
+    "DOI": "10.1112/S0024611506015747",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Viazovska",
@@ -2845,7 +2951,8 @@
     "container-title": "Annals of Mathematics",
     "volume": "185",
     "page": "991--1015",
-    "DOI": "10.4007/annals.2017.185.3.7"
+    "DOI": "10.4007/annals.2017.185.3.7",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Wilson",
@@ -2867,7 +2974,8 @@
     "container-title": "Physical Review D",
     "volume": "10",
     "page": "2445",
-    "DOI": "10.1103/PhysRevD.10.2445"
+    "DOI": "10.1103/PhysRevD.10.2445",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
   },
   {
     "id": "Schiller_ode_joy_wertz",
@@ -2896,7 +3004,7 @@
     "publisher": "Schiller Institute",
     "URL": "https://archive.schillerinstitute.com/transl/trans_schil_2poems.html",
     "language": "en",
-    "note": "English translation of the poem 'An die Freude' (1785) by Friedrich Schiller, translated by William F. Wertz, Jr."
+    "note": "English translation of the poem 'An die Freude' (1785) by Friedrich Schiller, translated by William F. Wertz, Jr. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Lucas1878",
@@ -2919,7 +3027,8 @@
     "container-title-short": "Amer. J. Math.",
     "volume": "1",
     "page": "289",
-    "DOI": "10.2307/2369311"
+    "DOI": "10.2307/2369311",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Minkowski1896",
@@ -2942,7 +3051,8 @@
     "container-title-short": "Acta Math.",
     "volume": "17",
     "page": "243",
-    "DOI": "10.1007/BF02417902"
+    "DOI": "10.1007/BF02417902",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Polyakov1987",
@@ -2964,7 +3074,8 @@
     "publisher": "Routledge",
     "publisher-place": "New York",
     "collection-title": "Contemporary Concepts in Physics",
-    "volume": "3"
+    "volume": "3",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "BisognanoWichmann75",
@@ -2991,7 +3102,8 @@
     "container-title-short": "J. Math. Phys.",
     "volume": "16",
     "page": "985",
-    "DOI": "10.1063/1.522599"
+    "DOI": "10.1063/1.522599",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "Schmidt1907",
@@ -3013,7 +3125,8 @@
     "container-title": "Mathematische Annalen",
     "container-title-short": "Math. Ann.",
     "volume": "63",
-    "page": "433"
+    "page": "433",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "Vaishnav25",
@@ -3036,6 +3149,7 @@
     "container-title-short": "Lect. Notes Comput. Sci.",
     "volume": "16237",
     "page": "202–219",
-    "DOI": "10.1007/978-3-032-11176-0_13"
+    "DOI": "10.1007/978-3-032-11176-0_13",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   }
 ]
