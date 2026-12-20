@@ -87,6 +87,7 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Journal of Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "6377"
     type: article
     volume: "36"
@@ -101,6 +102,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: Advances in Theoretical and Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "231"
     type: article
     volume: "2"
@@ -120,6 +122,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Klebanov
@@ -135,6 +138,7 @@ references:
     date-published: 2000-01-01
     year: 2000
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "052"
     type: article
     volume: "08"
@@ -152,6 +156,7 @@ references:
     date-published: 2001-01-01
     year: 2001
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Chandrasekaran
@@ -166,6 +171,8 @@ references:
     date-published: 2023-01-01
     year: 2023
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "082"
     type: article
     volume: "02"
@@ -183,7 +190,7 @@ references:
       - family-names: Carr
         given-names: Bernard
     journal: Universe or Multiverse?
-    notes: arXiv:hep-th/0302219
+    notes: "arXiv:hep-th/0302219. Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Cambridge University Press
     start: "247"
@@ -206,6 +213,7 @@ references:
     date-published: 2000-01-01
     year: 2000
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "006"
     type: article
     volume: "06"
@@ -223,6 +231,7 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "046"
     type: article
     volume: "05"
@@ -242,6 +251,7 @@ references:
     date-published: 2012-01-01
     year: 2012
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "045007"
     type: article
     volume: "85"
@@ -263,6 +273,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Cooper
@@ -276,7 +287,7 @@ references:
     year: 2026
     issue: "08"
     journal: Journal of High Energy Physics
-    notes: arXiv:2602.12265
+    notes: "arXiv:2602.12265. Registry check: Crossref, 2026-12-20; fields match."
     start: "212"
     type: article
     volume: "2026"
@@ -291,6 +302,7 @@ references:
     date-published: 1969-01-01
     year: 1969
     journal: Lecture Notes in Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     publisher:
       name: North-Holland
     start: "134"
@@ -308,6 +320,7 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: Bulletin of Symbolic Logic
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "362"
     type: article
     volume: "9"
@@ -318,6 +331,8 @@ references:
     date-published: 1975-01-01
     year: 1975
     journal: Logic Colloquium '73
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     publisher:
       name: North-Holland
     start: 73–118
@@ -333,6 +348,7 @@ references:
     date-published: 1979-01-01
     year: 1979
     journal: Journal of Philosophical Logic
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "219"
     type: article
     volume: "8"
@@ -347,6 +363,7 @@ references:
     date-published: 1908-01-01
     year: 1908
     journal: American Journal of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "222"
     type: article
     volume: "30"
@@ -357,6 +374,8 @@ references:
     date-published: 1951-02-01
     year: 1951
     edition: 2nd
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: University of California Press
     type: book
@@ -373,6 +392,7 @@ references:
     date-published: 2018-01-01
     year: 2018
     journal: Letters in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "2695"
     type: article
     volume: "108"
@@ -390,6 +410,7 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Nuclear Physics B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "85"
     type: article
     volume: "443"
@@ -408,6 +429,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "003"
     type: article
     volume: "02"
@@ -417,6 +439,8 @@ references:
     title: Le Degré zéro de l'écriture
     date-published: 1953-01-01
     year: 1953
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Seuil
     type: book
@@ -428,6 +452,8 @@ references:
     date-published: 1891-01-01
     year: 1891
     journal: Mathematische Annalen
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "279"
     type: article
     volume: "39"
@@ -438,6 +464,8 @@ references:
     date-published: 2004-01-01
     year: 2004
     journal: The Legacy of Niels Henrik Abel
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     publisher:
       name: Springer
     start: 685–727
@@ -456,6 +484,7 @@ references:
     date-published: 2013-01-01
     year: 2013
     journal: p-Adic Numbers, Ultrametric Analysis, and Applications
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "313"
     type: article
     volume: "5"
@@ -471,6 +500,8 @@ references:
         value: https://arxiv.org/abs/2601.11705
     title: String theory from maximal supersymmetry
     url: https://arxiv.org/abs/2601.11705
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     type: article
   - authors:
       - family-names: Veneziano
@@ -484,6 +515,7 @@ references:
     date-published: 1968-01-01
     year: 1968
     journal: Il Nuovo Cimento A
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "190"
     type: article
     volume: "57"
@@ -500,6 +532,7 @@ references:
     date-published: 1996-01-01
     year: 1996
     journal: Physics Letters B
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "283"
     type: article
     volume: "379"
@@ -516,6 +549,8 @@ references:
     date-published: 2025-01-01
     year: 2025
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "281"
     type: article
     volume: "07"
@@ -535,6 +570,8 @@ references:
     date-published: 2025-01-01
     year: 2025
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "160"
     type: article
     volume: "11"
@@ -545,6 +582,8 @@ references:
     date-published: 1990-01-01
     year: 1990
     journal: Number Theory and Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     publisher:
       name: Springer
     start: "276"
@@ -556,6 +595,8 @@ references:
     date-published: 1973-01-01
     year: 1973
     journal: Proceedings of Symposia in Pure Mathematics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "181"
     type: generic
     volume: "24"
@@ -566,6 +607,8 @@ references:
     date-published: 1987-01-01
     year: 1987
     journal: Mathematics of Computation
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "273"
     type: article
     volume: "48"
@@ -576,6 +619,8 @@ references:
     collection-title: Mathematical Surveys and Monographs
     date-published: 2005-01-01
     year: 2005
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     publisher:
       name: American Mathematical Society
       region: RI
@@ -588,6 +633,8 @@ references:
     title: De Divina Proportione
     date-published: 1509-01-01
     year: 1509
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: book
   - authors:
       - family-names: Pletser
@@ -598,6 +645,8 @@ references:
     title: "Fibonacci numbers and the golden ratio in biology, physics,
       astrophysics, chemistry and technology: a non-exhaustive review"
     url: https://arxiv.org/abs/1801.01369
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: report
   - authors:
       - family-names: Jagannathan
@@ -607,6 +656,8 @@ references:
     date-published: 2021-01-01
     year: 2021
     journal: Reviews of Modern Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "045001"
     type: article
     volume: "93"
@@ -616,6 +667,8 @@ references:
     date-published: 2018-01-01
     year: 2018
     journal: Scientific Reports
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     type: article
   - authors:
       - name: G. Sonnino et al.
@@ -624,6 +677,8 @@ references:
     date-published: 2024-01-01
     year: 2024
     journal: Axioms
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "862"
     type: article
     volume: "13"
@@ -634,6 +689,8 @@ references:
     date-published: 1979-01-01
     year: 1979
     journal: Astérisque
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "11"
     type: article
     volume: "61"
@@ -658,7 +715,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     type: article
   - authors:
       - family-names: González García
@@ -681,7 +739,7 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: González García
@@ -706,7 +764,7 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: Preprint
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Kiely
@@ -725,6 +783,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Physical Review A
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "022403"
     type: article
     volume: "113"
@@ -739,6 +799,8 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Physical Review Letters
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "1260"
     type: article
     volume: "75"
@@ -753,6 +815,8 @@ references:
     date-published: 2016-01-01
     year: 2016
     journal: Physical Review Letters
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "201101"
     type: article
     volume: "116"
@@ -767,6 +831,8 @@ references:
     date-published: 2011-01-01
     year: 2011
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "029"
     type: article
     volume: "04"
@@ -781,6 +847,8 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: SciPost Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "016"
     type: article
     volume: "2"
@@ -795,6 +863,7 @@ references:
     date-published: 1961-01-01
     year: 1961
     journal: IBM Journal of Research and Development
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "183"
     type: article
     volume: "5"
@@ -809,6 +878,7 @@ references:
     date-published: 1973-01-01
     year: 1973
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "2333"
     type: article
     volume: "7"
@@ -823,6 +893,7 @@ references:
     date-published: 1975-01-01
     year: 1975
     journal: Communications in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "199"
     type: article
     volume: "43"
@@ -839,6 +910,7 @@ references:
     date-published: 1977-01-01
     year: 1977
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "2738"
     type: article
     volume: "15"
@@ -856,6 +928,7 @@ references:
     date-published: 1986-01-01
     year: 1986
     journal: Communications in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "207"
     type: article
     volume: "104"
@@ -874,6 +947,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: Physics Letters B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "105"
     type: article
     volume: "428"
@@ -888,6 +962,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: Advances in Theoretical and Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "253"
     type: article
     volume: "2"
@@ -901,6 +976,8 @@ references:
     date-published: 2006-01-01
     year: 2006
     journal: Physical Review Letters
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "181602"
     type: article
     volume: "96"
@@ -924,6 +1001,7 @@ references:
     date-published: 2018-01-01
     year: 2018
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Polchinski
@@ -931,6 +1009,8 @@ references:
     title: String Theory
     date-published: 1998-01-01
     year: 1998
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -946,6 +1026,8 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: LMS/EPSRC Durham Symposium on Higher Structures in M-theory
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     type: conference-paper
   - authors:
       - family-names: Fiorenza
@@ -963,6 +1045,8 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: International Journal of Geometric Methods in Modern Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "1550018"
     type: article
     volume: "12"
@@ -973,6 +1057,8 @@ references:
     date-published: 1996-01-01
     year: 1996
     journal: Applied Categorical Structures
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "167"
     type: article
     volume: "4"
@@ -983,6 +1069,8 @@ references:
     date-published: 1971-01-01
     year: 1971
     journal: Actes du Congrès International des Mathématiciens (Nice, 1970)
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gauthier-Villars
     start: 329–334
@@ -992,6 +1080,8 @@ references:
     title: "Homotopy Type Theory: Univalent Foundations of Mathematics"
     date-published: 2013-01-01
     year: 2013
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Institute for Advanced Study
     type: book
@@ -1010,6 +1100,7 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: Mathematical Structures in Computer Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1010"
     type: article
     volume: "25"
@@ -1030,6 +1121,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: Proceedings of the ACM on Programming Languages
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: 3:1
     type: conference-paper
     volume: "3"
@@ -1045,6 +1137,8 @@ references:
     date-published: 2018-01-01
     year: 2018
     thesis-type: Ph.D. thesis
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     institution:
       name: Carnegie Mellon University
     type: thesis
@@ -1061,6 +1155,7 @@ references:
     date-published: 2021-01-01
     year: 2021
     journal: Lecture Notes in Computer Science
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     publisher:
       name: Springer
     start: "625"
@@ -1077,6 +1172,7 @@ references:
     year: 2020
     journal: Proceedings of the 9th ACM SIGPLAN International Conference on
       Certified Programs and Proofs
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "367"
     type: conference-paper
   - authors:
@@ -1093,6 +1189,7 @@ references:
     date-published: 2013-01-01
     year: 2013
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-001)."
     type: article
   - authors:
       - family-names: Oberarzbacher
@@ -1102,6 +1199,8 @@ references:
     date-published: 2013-01-01
     year: 2013
     journal: Estudios
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: 81–91
     type: article
     volume: "104"
@@ -1112,6 +1211,8 @@ references:
       les Choses)"
     date-published: 1966-01-01
     year: 1966
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -1126,6 +1227,7 @@ references:
     date-published: 2020-01-01
     year: 2020
     journal: Archai
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: e02804
     type: article
     volume: "28"
@@ -1142,6 +1244,8 @@ references:
     date-published: 2013-01-01
     year: 2013
     journal: Fortschritte der Physik
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "781"
     type: article
     volume: "61"
@@ -1162,6 +1266,8 @@ references:
     date-published: 2013-01-01
     year: 2013
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "062"
     type: article
     volume: "02"
@@ -1176,6 +1282,7 @@ references:
     date-published: 1964-01-01
     year: 1964
     journal: Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "195"
     type: article
     volume: "1"
@@ -1191,6 +1298,7 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: Foundations of Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1469"
     type: article
     volume: "33"
@@ -1220,6 +1328,7 @@ references:
     date-published: 2007-01-01
     year: 2007
     journal: Nature
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "871"
     type: article
     volume: "446"
@@ -1236,6 +1345,7 @@ references:
     date-published: 1972-01-01
     year: 1972
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "938"
     type: article
     volume: "28"
@@ -1254,6 +1364,7 @@ references:
     date-published: 1982-01-01
     year: 1982
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1804"
     type: article
     volume: "49"
@@ -1276,6 +1387,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "5039"
     type: article
     volume: "81"
@@ -1286,6 +1398,8 @@ references:
       inequalities and pioneering quantum information science"
     date-published: 2022-01-01
     year: 2022
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: website
   - authors:
       - family-names: Branciard
@@ -1311,6 +1425,7 @@ references:
     date-published: 2007-01-01
     year: 2007
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "210407"
     type: article
     volume: "99"
@@ -1327,6 +1442,7 @@ references:
     date-published: 2000-01-01
     year: 2000
     journal: Nuclear Physics B
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "123"
     type: article
     volume: "578"
@@ -1347,7 +1463,8 @@ references:
       defended (acta, grade 4.3); repository category 'Tesis y Trabajos de
       Grado' (English: undergraduate thesis). The later Zenodo deposit 'Golden
       Prime Symmetry Theory' (2025-09-11, doi:10.5281/zenodo.17100303, typed
-      'journal article' by Zenodo) is a separate version."
+      'journal article' by Zenodo) is a separate version. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     institution:
       name: Universidad del Tolima
     type: thesis
@@ -1358,6 +1475,8 @@ references:
     date-published: 1822-01-01
     year: 1822
     journal: Transactions of the Cambridge Philosophical Society
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "1"
     type: article
     volume: "1"
@@ -1375,6 +1494,7 @@ references:
     date-published: 2009-01-01
     year: 2009
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Dirichlet
@@ -1385,6 +1505,8 @@ references:
     date-published: 1837-01-01
     year: 1837
     journal: Abhandlungen der Königlichen Preußischen Akademie der Wissenschaften
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "33"
     type: article
   - authors:
@@ -1394,6 +1516,8 @@ references:
     date-published: 1859-01-01
     year: 1859
     journal: Monatsberichte der Berliner Akademie
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "671"
     type: article
   - authors:
@@ -1402,6 +1526,8 @@ references:
     title: Fundamenta nova theoriae functionum ellipticarum
     date-published: 1829-01-01
     year: 1829
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     publisher:
       name: Bornträger
     type: book
@@ -1412,6 +1538,8 @@ references:
     date-published: 1950-01-01
     year: 1950
     thesis-type: Ph.D. thesis
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     institution:
       name: Princeton University
     type: thesis
@@ -1428,6 +1556,7 @@ references:
     date-published: 2014-01-01
     year: 2014
     journal: Comptes Rendus Mathematique
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "965"
     type: article
     volume: "352"
@@ -1444,6 +1573,7 @@ references:
     date-published: 2011-01-01
     year: 2011
     journal: Mathematische Zeitschrift
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "605"
     type: article
     volume: "267"
@@ -1458,6 +1588,7 @@ references:
     date-published: 1966-01-01
     year: 1966
     journal: Il Nuovo Cimento
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "1"
     type: article
     volume: "44"
@@ -1468,6 +1599,8 @@ references:
     date-published: 1878-01-01
     year: 1878
     journal: Journal für die reine und angewandte Mathematik
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "1"
     type: article
     volume: "84"
@@ -1479,6 +1612,8 @@ references:
     title: "Autopoiesis and Cognition: The Realization of the Living"
     date-published: 1980-01-01
     year: 1980
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: D. Reidel
     type: book
@@ -1497,6 +1632,7 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "163"
     type: article
     volume: "04"
@@ -1513,6 +1649,7 @@ references:
     date-published: 2014-01-01
     year: 2014
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "030"
     type: article
     volume: "10"
@@ -1534,6 +1671,7 @@ references:
     date-published: 2018-01-01
     year: 2018
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "096"
     type: article
     volume: "05"
@@ -1552,6 +1690,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: Journal of High Energy Physics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "069"
     type: article
     volume: "02"
@@ -1570,6 +1709,7 @@ references:
     date-published: 2010-01-01
     year: 2010
     journal: Physical Review Letters
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "061602"
     type: article
     volume: "105"
@@ -1581,6 +1721,8 @@ references:
     title: "Geometry of Quantum States: An Introduction to Quantum Entanglement"
     date-published: 2006-01-01
     year: 2006
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -1595,6 +1737,7 @@ references:
     date-published: 2025-01-01
     year: 2025
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "066001"
     type: article
     volume: "111"
@@ -1610,6 +1753,7 @@ references:
     title: Sphere Packings, Lattices and Groups
     date-published: 1988-01-01
     year: 1988
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     publisher:
       name: Springer
     type: book
@@ -1626,6 +1770,7 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: Inventiones Mathematicae
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "63"
     type: article
     volume: "154"
@@ -1637,6 +1782,8 @@ references:
     title: Grassmannian Geometry of Scattering Amplitudes
     date-published: 2016-01-01
     year: 2016
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -1653,6 +1800,7 @@ references:
     date-published: 2014-01-01
     year: 2014
     journal: Inventiones Mathematicae
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "637"
     type: article
     volume: "198"
@@ -1669,6 +1817,7 @@ references:
     date-published: 1975-01-01
     year: 1975
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "395"
     type: article
     volume: "11"
@@ -1685,6 +1834,7 @@ references:
     url: https://arxiv.org/abs/hep-ph/9709356
     date-published: 1997-01-01
     year: 1997
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     type: article
   - authors:
       - family-names: Osterwalder
@@ -1699,6 +1849,7 @@ references:
     date-published: 1973-01-01
     year: 1973
     journal: Communications in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "83"
     type: article
     volume: "31"
@@ -1716,6 +1867,7 @@ references:
     date-published: 2006-01-01
     year: 2006
     journal: arXiv
+    notes: "Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Scott
@@ -1728,6 +1880,7 @@ references:
     date-published: 2006-01-01
     year: 2006
     journal: Proceedings of the London Mathematical Society
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "345"
     type: article
     volume: "92"
@@ -1742,6 +1895,7 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: Annals of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "991"
     type: article
     volume: "185"
@@ -1756,6 +1910,7 @@ references:
     date-published: 1974-01-01
     year: 1974
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "2445"
     type: article
     volume: "10"
@@ -1771,8 +1926,9 @@ references:
     year: 1785
     languages:
       - en
-    notes: English translation of the poem 'An die Freude' (1785) by Friedrich
-      Schiller, translated by William F. Wertz, Jr.
+    notes: "English translation of the poem 'An die Freude' (1785) by Friedrich
+      Schiller, translated by William F. Wertz, Jr. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Schiller Institute
     translators:
@@ -1791,6 +1947,7 @@ references:
     date-published: 1878-01-01
     year: 1878
     journal: American Journal of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "289"
     type: article
     volume: "1"
@@ -1805,6 +1962,7 @@ references:
     date-published: 1896-01-01
     year: 1896
     journal: Acta Mathematica
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "243"
     type: article
     volume: "17"
@@ -1815,6 +1973,8 @@ references:
     collection-title: Contemporary Concepts in Physics
     date-published: 1987-01-01
     year: 1987
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     type: book
@@ -1832,6 +1992,7 @@ references:
     date-published: 1975-01-01
     year: 1975
     journal: Journal of Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "985"
     type: article
     volume: "16"
@@ -1842,6 +2003,8 @@ references:
     date-published: 1907-01-01
     year: 1907
     journal: Mathematische Annalen
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "433"
     type: article
     volume: "63"
@@ -1857,6 +2020,7 @@ references:
     date-published: 2025-01-01
     year: 2025
     journal: Lecture Notes in Computer Science
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: 202–219
     type: article
     volume: "16237"
