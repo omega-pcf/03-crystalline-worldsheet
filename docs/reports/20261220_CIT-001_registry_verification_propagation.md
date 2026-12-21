@@ -132,3 +132,90 @@ right.
   family-wide.
 - `08-sp-clock` `docs/reports/20261220_CIT-002_61_record_registry_verification.md`
   — the first application of the process.
+
+
+---
+
+## Addendum (2026-12-21) — MATERIAL fixes applied
+
+Applied on branch `wave/cit-material` under the operator's ruling on the
+triage `CIT_TRIAGE_20261221`: every MATERIAL row of that triage is applied,
+the `type` rows included at the triage's medium confidence, one rejection
+noted below. The rows of this report stay untouched as the snapshot of the
+pass; this section records the settlement.
+
+| key | field | before | after | authority |
+|---|---|---|---|---|
+| `lawvere69` | type | `article-journal` | `chapter` | Crossref 10.1007/BFb0080769 (medium) |
+| `russell08` | DOI | `10.2307/2272708` | `10.2307/2369948` | Crossref, 2026-12-21 |
+| `gonzalez26oddzeta` | title | `Odd Zeta Values from the PCF Torus: φ and π as Arithmetic-Geometric Sources` | `Odd Zeta Values from Pentagonal 𝔽₁-Descent: a Λ-structure on ℤ[φ], the character χ₅, and the zeta function` | DataCite 10.5281/zenodo.19492791 + `02-odd-zeta` `package.json` description |
+| `deMouraUllrich21` | type | `article-journal` | `chapter` | Crossref 10.1007/978-3-030-79876-5_37 (medium) |
+| `ConnesConsaniSite` | page | `965--969` | `971-975` | Crossref 10.1016/j.crma.2014.07.009 |
+| `AHL19` | issued | `2019` | `2021` | Crossref 10.1007/JHEP02(2021)069 |
+| `Martin` | DOI | `10.1142/S0217751X09033232` | `10.48550/arXiv.hep-ph/9709356` | DataCite, 2026-12-21 (re-read: title `A Supersymmetry Primer`, creator Martin, Stephen P., 1997) |
+| `Scott` | DOI | `10.1112/S0024611506015747` | `10.1112/S0024611505015571` | Crossref, 2026-12-21 |
+| `Minkowski1896` | DOI | `10.1007/BF02417902` | **removed — no verified replacement** (second search below) | Crossref + DataCite, 2026-12-21 |
+| `BisognanoWichmann75` | DOI | `10.1063/1.522599` | `10.1063/1.522605` | Crossref, 2026-12-21 |
+| `Vaishnav25` | type | `article-journal` | `chapter` | Crossref 10.1007/978-3-032-11176-0_13 (medium) |
+
+Registry-clause edits forced by the field edits (offline gate
+`csl:verify`): `Martin`'s clause now names **DataCite** (its identifier moved
+to a DataCite deposit) with the date of today's read of that deposit;
+`Minkowski1896`'s clause became
+`Registry check: Crossref and DataCite, 2026-12-21; no DOI record (negative title search).`
+Both verdicts stay inside the closed vocabulary of
+`scripts/tasks/verify-citations.ts`.
+
+### Second search for `Minkowski1896` (2026-12-21)
+
+The carried identifier was re-probed and the record's own title was queried
+against every register reachable from this environment:
+
+- **doi.org** — `10.1007/BF02417902` → HTTP 404 (unregistered).
+- **Crossref** — `works?query.bibliographic=` on the record's title (no match;
+  top rows are unrelated number-theory titles), `works?query.title=` on
+  `Sur les proprietes des nombres entiers de la forme` (no match),
+  `works?query.author=Minkowski&query.bibliographic=nombres entiers forme`
+  restricted to 1890-1900 (0 results), and the journal's own deposit
+  `journals/0001-5962/works` for 1892-1895 and 1895-1897: Crossref dates
+  *Acta Mathematica* vol. 17 to **1893** (its pages 1-395, no Minkowski
+  article at p. 243) and holds only two Minkowski articles for the journal —
+  `10.1007/bf02402203` (1885) and `10.1007/bf02415501` (1902).
+- **DataCite** — `dois?query=` on the exact title (0) and on
+  `Minkowski nombres entiers forme` (0).
+- **OpenAlex** — `filter=title.search:` on the title phrasings (0 hits); the
+  author's works for 1895-1897 (4 records: `10.24033/asens.421`, the Numdam
+  *Nouvelles Annales de Mathématiques* 15 (1896) 393-403 `…dérivées de
+  l'intuition de l'espace`, and two zbMATH-only entries) — none is this work.
+- **zbMATH** — `api.zbmath.org` answered HTTP 502 / timed out and `zbmath.org`
+  answered HTTP 403: not reachable from this environment on 2026-12-21.
+- **arXiv** — `export.arxiv.org/api/query` answered HTTP 429 on every attempt
+  (rate-limited, not answered).
+- **Semantic Scholar** — HTTP 429 on every attempt (rate-limited, not answered).
+- **Web search (donsetch)** — exact-phrase search
+  `"Sur les propriétés des nombres entiers de la forme" Minkowski` and
+  `Minkowski "ax2 + by2 + cz2" 1896 "Acta Mathematica" volume 17 page 243`:
+  no matching bibliographic record in any result.
+
+No candidate for the same work surfaced, so the `DOI` field was removed and the
+record is carried DOI-less. Two supporting observations from the same probes:
+the identifier exists in no register, and the record's own volume/year pair
+(vol. 17, 1896) disagrees with the register's dating of that volume (1893).
+
+Derived artifacts were regenerated with `pnpm run metadata`
+(`src/bibliography.bib` and `CITATION.cff` follow the records; `.zenodo.json`
+moves only in the reference and related-identifier lines these records drive
+and is byte-identical across regeneration runs). Gates after the edit:
+`csl:check`, `csl:verify`, `selfcitations:check`, `preprint-notes:check`,
+`type-check`, `test:build`, `manifest:check` and `verify` — all exit 0.
+
+`inventory:check` (inside `validate`) fails here for a cause that predates
+this wave: the checkout carries another session's uncommitted
+`scripts/tasks/witness-inventory.ts`, whose definition-span exclusion
+re-measures the census against the committed
+`docs/generated/witness-inventory.md` (`\LeanInline` 3 → 0, `\witness`
+501 → 500). Proven pre-existing on the pre-wave HEAD in a clean worktree at
+HEAD: `pnpm run inventory:check` exits 0 there, and exits 1 as soon as that
+one uncommitted script is copied in — no file this wave touched is an input
+to the census. Nothing was pushed; the work is a local `--no-ff` merge of
+`wave/cit-material`.

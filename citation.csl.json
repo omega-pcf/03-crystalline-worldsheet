@@ -351,7 +351,7 @@
   },
   {
     "id": "lawvere69",
-    "type": "article-journal",
+    "type": "chapter",
     "title": "Diagonal arguments and cartesian closed categories",
     "author": [
       {
@@ -464,7 +464,7 @@
     "container-title-short": "Amer. J. Math.",
     "volume": "30",
     "page": "222",
-    "DOI": "10.2307/2272708",
+    "DOI": "10.2307/2369948",
     "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
@@ -1013,7 +1013,7 @@
   {
     "id": "gonzalez26oddzeta",
     "type": "article",
-    "title": "Odd Zeta Values from the PCF Torus: φ and π as Arithmetic-Geometric Sources",
+    "title": "Odd Zeta Values from Pentagonal 𝔽₁-Descent: a Λ-structure on ℤ[φ], the character χ₅, and the zeta function",
     "author": [
       {
         "family": "González García",
@@ -1733,7 +1733,7 @@
   },
   {
     "id": "deMouraUllrich21",
-    "type": "article-journal",
+    "type": "chapter",
     "title": "The Lean 4 theorem prover and programming language",
     "author": [
       {
@@ -2395,7 +2395,7 @@
     "container-title": "Comptes Rendus Mathematique",
     "container-title-short": "Comptes Rendus Math.",
     "volume": "352",
-    "page": "965--969",
+    "page": "971-975",
     "DOI": "10.1016/j.crma.2014.07.009",
     "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
@@ -2614,7 +2614,7 @@
     "issued": {
       "date-parts": [
         [
-          2019
+          2021
         ]
       ]
     },
@@ -2855,8 +2855,8 @@
       ]
     },
     "URL": "https://arxiv.org/abs/hep-ph/9709356",
-    "DOI": "10.1142/S0217751X09033232",
-    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    "DOI": "10.48550/arXiv.hep-ph/9709356",
+    "note": "Registry check: DataCite, 2026-12-21; discrepancy reported (CIT-001)."
   },
   {
     "id": "OsterwalderSchrader",
@@ -2928,7 +2928,7 @@
     "container-title-short": "Proc. LMS",
     "volume": "92",
     "page": "345--380",
-    "DOI": "10.1112/S0024611506015747",
+    "DOI": "10.1112/S0024611505015571",
     "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
@@ -3051,8 +3051,7 @@
     "container-title-short": "Acta Math.",
     "volume": "17",
     "page": "243",
-    "DOI": "10.1007/BF02417902",
-    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    "note": "Registry check: Crossref and DataCite, 2026-12-21; no DOI record (negative title search)."
   },
   {
     "id": "Polyakov1987",
@@ -3102,7 +3101,7 @@
     "container-title-short": "J. Math. Phys.",
     "volume": "16",
     "page": "985",
-    "DOI": "10.1063/1.522599",
+    "DOI": "10.1063/1.522605",
     "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
@@ -3130,7 +3129,7 @@
   },
   {
     "id": "Vaishnav25",
-    "type": "article-journal",
+    "type": "chapter",
     "title": "Lean4Less: eliminating definitional equalities from Lean via an extensional-to-intensional translation",
     "author": [
       {
