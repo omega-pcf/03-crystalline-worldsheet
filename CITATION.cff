@@ -306,7 +306,7 @@ references:
     publisher:
       name: North-Holland
     start: "134"
-    type: article
+    type: generic
     volume: "92"
   - authors:
       - family-names: Yanofsky
@@ -355,10 +355,10 @@ references:
   - authors:
       - family-names: Russell
         given-names: B.
-    doi: 10.2307/2272708
+    doi: 10.2307/2369948
     identifiers:
       - type: doi
-        value: 10.2307/2272708
+        value: 10.2307/2369948
     title: Mathematical logic as based on the theory of types
     date-published: 1908-01-01
     year: 1908
@@ -709,8 +709,8 @@ references:
         value: 10.5281/zenodo.19492791
       - type: url
         value: https://doi.org/10.5281/zenodo.19492791
-    title: "Odd Zeta Values from the PCF Torus: φ and π as Arithmetic-Geometric
-      Sources"
+    title: "Odd Zeta Values from Pentagonal 𝔽₁-Descent: a Λ-structure on ℤ[φ], the
+      character χ₅, and the zeta function"
     url: https://doi.org/10.5281/zenodo.19492791
     date-published: 2026-01-01
     year: 2026
@@ -1159,7 +1159,7 @@ references:
     publisher:
       name: Springer
     start: "625"
-    type: article
+    type: generic
     volume: "12699"
   - authors:
       - name: The mathlib Community
@@ -1557,7 +1557,8 @@ references:
     year: 2014
     journal: Comptes Rendus Mathematique
     notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
-    start: "965"
+    start: "971"
+    end: "975"
     type: article
     volume: "352"
   - authors:
@@ -1687,8 +1688,8 @@ references:
       - type: doi
         value: 10.1007/JHEP02(2021)069
     title: Stringy canonical forms
-    date-published: 2019-01-01
-    year: 2019
+    date-published: 2021-01-01
+    year: 2021
     journal: Journal of High Energy Physics
     notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "069"
@@ -1824,17 +1825,17 @@ references:
   - authors:
       - family-names: Martin
         given-names: S. P.
-    doi: 10.1142/S0217751X09033232
+    doi: 10.48550/arXiv.hep-ph/9709356
     identifiers:
       - type: doi
-        value: 10.1142/S0217751X09033232
+        value: 10.48550/arXiv.hep-ph/9709356
       - type: url
         value: https://arxiv.org/abs/hep-ph/9709356
     title: A Supersymmetry Primer
     url: https://arxiv.org/abs/hep-ph/9709356
     date-published: 1997-01-01
     year: 1997
-    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    notes: "Registry check: DataCite, 2026-12-21; discrepancy reported (CIT-001)."
     type: article
   - authors:
       - family-names: Osterwalder
@@ -1872,10 +1873,10 @@ references:
   - authors:
       - family-names: Scott
         given-names: J.
-    doi: 10.1112/S0024611506015747
+    doi: 10.1112/S0024611505015571
     identifiers:
       - type: doi
-        value: 10.1112/S0024611506015747
+        value: 10.1112/S0024611505015571
     title: Grassmannians and cluster algebras
     date-published: 2006-01-01
     year: 2006
@@ -1954,15 +1955,12 @@ references:
   - authors:
       - family-names: Minkowski
         given-names: H.
-    doi: 10.1007/BF02417902
-    identifiers:
-      - type: doi
-        value: 10.1007/BF02417902
     title: Sur les propriétés des nombres entiers de la forme a x^2 + b y^2 + c z^2
     date-published: 1896-01-01
     year: 1896
     journal: Acta Mathematica
-    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    notes: "Registry check: Crossref and DataCite, 2026-12-21; no DOI record
+      (negative title search)."
     start: "243"
     type: article
     volume: "17"
@@ -1984,10 +1982,10 @@ references:
         given-names: J. J.
       - family-names: Wichmann
         given-names: E. H.
-    doi: 10.1063/1.522599
+    doi: 10.1063/1.522605
     identifiers:
       - type: doi
-        value: 10.1063/1.522599
+        value: 10.1063/1.522605
     title: On the duality condition for a Hermitian scalar field
     date-published: 1975-01-01
     year: 1975
@@ -2022,7 +2020,7 @@ references:
     journal: Lecture Notes in Computer Science
     notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: 202–219
-    type: article
+    type: generic
     volume: "16237"
 doi: 10.5281/zenodo.21343602
 preferred-citation:
