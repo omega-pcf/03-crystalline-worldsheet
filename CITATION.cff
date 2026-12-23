@@ -1752,9 +1752,14 @@ references:
       - type: doi
         value: 10.1007/978-1-4757-6568-7
     title: Sphere Packings, Lattices and Groups
-    date-published: 1988-01-01
-    year: 1988
-    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    date-published: 1999-01-01
+    year: 1999
+    edition: "3"
+    notes: "Registry check: Crossref, 2026-12-22; fields match. Third edition:
+      Crossref's issued/printed year for the carried DOI is 1999 (ISBNs
+      9781441931344, 9781475765687), matching Springer's Third Edition page for
+      the same DOI; the register previously carried 1988 (first edition) with
+      the 1999 DOI — re-dated per SIB-001 / RUL-001 P5 (2026-12-22)."
     publisher:
       name: Springer
     type: book

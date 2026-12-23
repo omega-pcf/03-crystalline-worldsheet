@@ -2722,14 +2722,15 @@
     "issued": {
       "date-parts": [
         [
-          1988
+          1999
         ]
       ]
     },
     "publisher": "Springer",
     "publisher-place": "New York",
+    "edition": "3",
     "DOI": "10.1007/978-1-4757-6568-7",
-    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    "note": "Registry check: Crossref, 2026-12-22; fields match. Third edition: Crossref's issued/printed year for the carried DOI is 1999 (ISBNs 9781441931344, 9781475765687), matching Springer's Third Edition page for the same DOI; the register previously carried 1988 (first edition) with the 1999 DOI — re-dated per SIB-001 / RUL-001 P5 (2026-12-22)."
   },
   {
     "id": "FZ",
